@@ -21,8 +21,25 @@ User can click the bar to see all the incidents that contributed to the bar, in 
 
 <img width="452" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/78af85bf-9726-400e-a405-2bdbd3ff07ae">
 
-Alert Ticket
+# Alert Ticket
+The system generates alerts for an incident type if the rate of incidents in a contract id for a day exceeds a defined threshold. These alerts are sent to ZenDesk and are displayed in this page.
 
-Daily Report
+<img width="429" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/1f995e1a-679d-4759-bb83-fcf7a2c724ba">
 
-Process Monitoring
+
+# Daily Report
+At the end of each day, a report is generated for each contract id and incident type combination, and sent to zendesk, if incident count for the day is greater than 0.
+
+<img width="412" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/54895afa-eeed-4193-a99d-26ec4a6f5da3">
+
+
+# Process Monitoring
+There are 3 types of background processing in this tool.
+1. For parsing incident emails from SNS and populating DB with incidents.
+2. For generating alerts into ZenDesk if rate of incident per hour for a given contractID exceeds a predefined threshold.
+3. For generating an end of the day report into ZenDesk, if any incidents happened for a contract ID/Incident type combination.
+4. For monitoring the above 3 processes and generating alerts into ZenDesk if the processes are not running as expected. If issue is not resolved, it resends alert into ZenDesk at 5, 10 and 15 min intervals before stopping for the day.
+
+This page shows the various background processing and their last run time etc.
+
+<img width="452" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/cc95b66b-d6d3-4817-8d29-8c180fd0d8bb">
