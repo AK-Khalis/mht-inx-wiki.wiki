@@ -1,4 +1,8 @@
-The tool reads incident reporting emails from SNS and allows reporting and alerts based on the incidents. It integrates with ZenDesk for alert and end of the day report generation. It has the following functionality.
+The tool reads incident reporting emails from SNS and allows reporting and alerts based on the incidents. It integrates with ZenDesk for alert and end of the day report generation. 
+
+The tool can be accessed via url http://devcloud.mhtlighting.com/I-MAC/ . username is sadmin and password is sadmin.
+
+It has the following functionality.
 
 # Incidents Dashboard
 <img width="452" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/4d48445d-9bbd-45b1-b4d0-38ad39cca22d">
