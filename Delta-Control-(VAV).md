@@ -10,3 +10,9 @@ Now 3 commands can be sent to the selected VAVs.
 3. Set level - whatever is the user selected level in the level slider, is set to the selected VAVs
 
 <img width="1348" alt="Screenshot 2023-08-08 at 10 14 37 PM" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/48a687db-a64c-493f-9e73-3b88e6524d25">
+
+## COAP Message
+A coap message is sent to each selected VAV with the following characteristics
+Command: set_vav <selected vav number 1-8> <selected range 0-100>
+Resource: inx,network
+Key: cmd
