@@ -2,7 +2,7 @@ This function allows for super admin to control the meachanism of sending error 
 
 # Open Instance Control function under Management menu.
 
-<img width="750" alt="Screenshot 2023-08-30 at 10 04 41 AM" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/3abe6d7b-2105-4648-9477-cb4c002cfaa8">
+<img width="261" alt="Screenshot 2023-08-30 at 10 07 19 AM" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/51f7357f-9593-4e86-a836-a48cc0f10c97">
 
 # Change Alert Type to enable/disable notifications and methods
 
