@@ -1,6 +1,8 @@
-# Log into Inspextor instance
+This function allows for super admin to control the meachanism of sending error notifications that are sent out by Inspextor in response to various events (network and other) that the dev and support team needs to be notified on. The functionality is only available to super admins. It can be used as follows:
 
 # Open Instance Control function under Management menu.
+
+<img width="750" alt="Screenshot 2023-08-30 at 10 04 41 AM" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/3abe6d7b-2105-4648-9477-cb4c002cfaa8">
 
 # Change Alert Type to enable/disable notifications and methods
 
