@@ -51,7 +51,7 @@ Admins have the responsibility of managing user roles, including the addition of
 **Adding Tester Users:**
 * Admins can add tester users through the User Management system.
 * Select the role 'tester' from available roles during the user creation process.
-* Provide basic user information alongside assigning the 'tester' role.
+* Provide basic user information alongside assigning the 'Tester' role.
 
 This systematic approach to Test Bench management ensures a streamlined testing process while empowering administrators to configure, manage, and expand the user base efficiently.
 
