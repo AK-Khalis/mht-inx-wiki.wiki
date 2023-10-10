@@ -1,6 +1,6 @@
 A **Test Bench** is a crucial component in the realm of testing, providing a structured environment for evaluating the performance and functionality of various systems. In particular, it excels at conducting tests against a **fixture**, allowing for systematic examination and validation.
 
-# How to Configure
+# How to Configure?
 Admin users hold the key to configuring the Test Bench effectively. The configuration process involves setting up remote server information, including SSH details such as IP address, port number, username, and password. Additionally, administrators can fine-tune settings through a JSON configuration file.
 
 **Remote Server Configuration:**
@@ -20,7 +20,7 @@ Step 3:
 
 ![Image 3](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/testbench3.png)
 
-# How to Test a Fixture
+# How to Test a Fixture?
 Both admin and tester users can harness the configured settings to perform tests on fixtures. Importantly, testers are shielded from the intricate configuration setups for a seamless testing experience.
 
 **Testing Procedure:**
@@ -45,7 +45,7 @@ Step 4:
 
 ![Image 4](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/tbRuntest4.png)
 
-# How to Add Tester Users
+# How to Add Tester Users?
 Admins have the responsibility of managing user roles, including the addition of tester users to the system. The process involves utilizing the User Management interface and assigning the 'tester' role to the intended user.
 
 **Adding Tester Users:**
