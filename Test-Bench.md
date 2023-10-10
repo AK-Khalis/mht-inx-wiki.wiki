@@ -5,7 +5,7 @@ Admin users hold the key to configuring the Test Bench effectively. The configur
 
 **Remote Server Configuration:**
 * Admin users have the privilege to configure remote server details.
-* Essential information includes SSH IP, port, username, and password.
+* Essential information includes SSH IP address, port, username, and password.
 * A JSON configuration file provides a structured means to customize the test environment.
 
 # How to Test a Fixture
