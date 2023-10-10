@@ -9,12 +9,15 @@ Admin users hold the key to configuring the Test Bench effectively. The configur
 * A JSON configuration file provides a structured means to customize the test environment.
 
 Step 1:
+
 ![Image 1](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/testbench1.png)
 
 Step 2:
+
 ![Image 2](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/testbench2.png)
 
 Step 3:
+
 ![Image 3](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/testbench3.png)
 
 # How to Test a Fixture
@@ -27,15 +30,19 @@ Both admin and tester users can harness the configured settings to perform tests
 * Upon submission, the Test Bench generates and presents the test results.
 
 Step 1:
+
 ![Image 1](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/tbRuntest1.png)
 
 Step 2:
+
 ![Image 2](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/tbRuntest2.png)
 
 Step 3:
+
 ![Image 3](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/tbRuntest3.png)
 
 Step 4:
+
 ![Image 4](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/tbRuntest4.png)
 
 # How to Add Tester Users
