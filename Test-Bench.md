@@ -53,5 +53,17 @@ Admins have the responsibility of managing user roles, including the addition of
 * Select the role 'tester' from available roles during the user creation process.
 * Provide basic user information alongside assigning the 'Tester' role.
 
+Step 1
+
+![Image 1](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/user1.png)
+
+Step 2
+
+![Image 2](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/user2.png)
+
+Step 3
+
+![Image 3](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/user3.png)
+
 This systematic approach to Test Bench management ensures a streamlined testing process while empowering administrators to configure, manage, and expand the user base efficiently.
 
