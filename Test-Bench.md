@@ -10,15 +10,11 @@ Admin users hold the key to configuring the Test Bench effectively. The configur
 
 Step 1:
 
-![Image 1](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/testbench1.png)
+![Image 1](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/testbench2.png)
 
 Step 2:
 
-![Image 2](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/testbench2.png)
-
-Step 3:
-
-![Image 3](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/testbench3.png)
+![Image 2](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/testbench3.png)
 
 # How to Test a Fixture?
 Both admin and tester users can harness the configured settings to perform tests on fixtures. Importantly, testers are shielded from the intricate configuration setups for a seamless testing experience.
