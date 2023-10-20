@@ -5,7 +5,7 @@ The Circadian Rhythm Policy operates by modifying the color temperature of light
 
 # How to set Circadian rhythm policy?
 
-* Go to Controls -> Lighting Policy -> + Circadian Rhythm Policy.
+* Go to Controls → Lighting Policy → + Circadian Rhythm Policy.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/circ1.png)
 
