@@ -1,6 +1,15 @@
 ## Introduction
+Welcome to the cutting-edge world of Power over Ethernet (PoE) desks, a transformative solution presented by MHT Technologies. In this documentation, we explore the innovative integration of PoE technology into modern workspace design, offering a seamless, clutter-free, and efficient work environment.
 
-Desks is a comprehensive system designed for creating and managing floor maps and desks within those floors. Users can access detailed information about desk status, including occupancy, temperature, and humidity. Admin users have the additional capabilities of creating, modifying, and deleting floors and desks, while other users are limited to viewing floor listings and desk statuses.
+What is PoE?
+Power over Ethernet is a technology that enables electrical power to be passed along with data over standard Ethernet cabling. This allows a single cable to provide both data connection and electric power to devices such as wireless access points, IP cameras, and, in our case, sophisticated office desks.
+
+Advantages of PoE Desks
+Simplicity and Cost Savings: With PoE, electrical power requirements are streamlined, reducing the need for additional power supplies and outlets.
+Flexibility: PoE desks can be placed or moved to where they are needed without concern for the availability of power outlets.
+Safety: PoE delivers a low-voltage power supply, minimizing the risk of electric shock and fire hazard.
+Reliability: PoE power comes from a central and universally compatible source, which can be backed-up by an uninterruptible power supply, ensuring consistent operability.
+Scalability: It's easy to add or adjust the configuration as your office needs change.
 
 ---
 
