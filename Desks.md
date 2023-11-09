@@ -108,6 +108,9 @@ Regular users can only view desks and their status.
 
 1. Admin users can drag and drop desk markers to change their location.
 2. A modal window will confirm the desk's location change.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk_move.png)
+
 3. Click "Yes" to confirm the changes.
 
 ## 2.4 How to delete Desk Info?
