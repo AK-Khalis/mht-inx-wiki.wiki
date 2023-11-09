@@ -6,35 +6,31 @@ Desks is a comprehensive system designed for creating and managing floor maps an
 
 # 1. Floor Management
 
-Admin users can create, modify, delete, and view floor details. Regular users can only floor listing.
+Users can view a list of floors.
+Admin users have the ability to create, modify, delete, and view floor details.
+Regular users can only view floor details.
 
-## 1.1 Floor Listing
-
-- Users can view a list of floors.
-- Admin users have the ability to create, modify, delete, and view floor details.
-- Regular users can only view floor details.
-
-## 1.2 How to add a Floor Map?
+## 1.1 How to add a Floor Map?
 
 1. Click on the "Add Floor Map" button.
 2. A modal window will appear.
 3. Provide floor details, including floor name, including clusters, and upload a floor image.
 4. Click the "Save" button to add the new floor details to the listing.
 
-## 1.3 How to modify Floor Info?
+## 1.2 How to modify Floor Info?
 
 1. Click on the "Edit" button on the floor listing.
 2. A modal window will appear.
 3. Make the necessary changes.
 4. Click "Save" to update the floor information.
 
-## 1.4 How to delete Floor Info?
+## 1.3 How to delete Floor Info?
 
 1. Click on the "Delete" button on the floor listing.
 2. A confirmation window will appear.
 3. Confirm the deletion to remove the floor and all associated desks.
 
-## 1.5 Viewing Desks in a Floor
+## 1.4 Viewing Desks in a Floor
 
 - Click on the "View" button on the floor listing to display all desks on that particular floor.
 
