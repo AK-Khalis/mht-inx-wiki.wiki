@@ -87,8 +87,9 @@ Regular users can only view desks and their status.
 - Orange: Desk is active and occupied.
 - Red: Desk is active, but there is a sensor error.
 
-## 2.7 Summery view of floor
+## 2.7 Summary View of Floor
 
-- There is an additional feature *summery view* to show entire floor status.
-- Occupancy shows like Occupied Desk Count / Total Desk Count.
-- All others shows the latest average values of desks on the floor
+- An additional feature, the "Summary View," is available to display the entire floor status.
+- Occupancy is represented as "Occupied Desk Count / Total Desk Count."
+- Other metrics show the latest average values of desks on the floor, providing a comprehensive overview of the floor's status.
+
