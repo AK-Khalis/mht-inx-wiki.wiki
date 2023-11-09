@@ -10,26 +10,45 @@ Users can view a list of floors.
 Admin users have the ability to create, modify, delete, and view floor details.
 Regular users can only view floor details.
 
-## 1.1 How to add a Floor Map?
-
-1. Click on the "Add Floor Map" button.
-
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor1.png)
 
+## 1.1 How to add a Floor Map?
+
+1. Click on the "+ New Floor" button.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor2.png)
+
 2. A modal window will appear.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor3.png)
+
 3. Provide floor details, including floor name, including clusters, and upload a floor image.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor4.png)
+
 4. Click the "Save" button to add the new floor details to the listing.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor5.png)
 
 ## 1.2 How to modify Floor Info?
 
 1. Click on the "Edit" button on the floor listing.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor6_0.png)
+
 2. A modal window will appear.
 3. Make the necessary changes.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor6_1.png)
+
 4. Click "Save" to update the floor information.
 
-## 1.3 How to delete Floor Info?
+## 1.3 How to remove Floor Information?
 
 1. Click on the "Delete" button on the floor listing.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor2.png)
+
 2. A confirmation window will appear.
 3. Confirm the deletion to remove the floor and all associated desks.
 
