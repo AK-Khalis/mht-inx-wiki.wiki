@@ -47,12 +47,17 @@ Regular users can only view floor details.
 
 1. Click on the "Delete" button on the floor listing.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor2.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor7_0.png)
 
 2. A confirmation window will appear.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor7_1.png)
+
 3. Confirm the deletion to remove the floor and all associated desks.
 
 ## 1.4 Viewing Desks in a Floor
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor8_0.png)
 
 - Click on the "View" button on the floor listing to display all desks on that particular floor.
 
@@ -64,20 +69,39 @@ Users can view desks on the selected floor.
 Admin users can create, modify, delete, and view desk status details.
 Regular users can only view desks and their status.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor_desks.png)
+
 ## 2.1 How to add a Desk to the Floor
 
 1. Admin users can click on the desired location to add a desk.
 2. A popover will appear.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk1.png)
+
 3. Click on the "Add Desk" button in the popover.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk1_1.png)
+
 4. In the modal window, provide desk details such as name, unique serial number (from sensor), and desk type.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk1_2.png)
+
 5. Click "Save" to add the new desk and display a marker representing the desk on the floor.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk1_3.png)
 
 ## 2.2 How to modify Desk Info
 
 1. Admin users can click on the desired desk marker on the floor.
 2. Click on the "Edit" button in the popover.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk2.png)
+
 3. A modal window will appear.
 4. Make the necessary changes.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk2_3.png)
+
 5. Click "Save" to update the desk information.
 
 ## 2.3 How to move desk to another Location?
@@ -89,16 +113,34 @@ Regular users can only view desks and their status.
 ## 2.4 How to delete Desk Info?
 
 1. Click on the "Edit" button on the desk marker's popover.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk3.png)
+
 2. A modal window will appear.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk3_1.png)
+
 3. Click on the "Delete" button in the modal window.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk3_2.png)
+
 4. Confirm the deletion to remove the mapped desk from the floor.
 
 ## 2.5 How to View Desks Status?
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk4.png)
+
 - Click on the "View" button on the desk's popover to show the desks' status in a modal window.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk4_1.png)
+
 - Users without admin roles can view desk status by clicking on the desk's marker.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk4_2.png)
+
 ## 2.6 Desk Marker Colors and Occupancy Status
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk5.png)
 
 - Grey: Desk is inactive or not responding.
 - Green: Desk is active and vacant.
@@ -106,6 +148,8 @@ Regular users can only view desks and their status.
 - Red: Desk is active, but there is a sensor error.
 
 ## 2.7 Summary View of Floor
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk6.png)
 
 - An additional feature, the "Summary View," is available to display the entire floor status.
 - Occupancy is represented as "Occupied Desk Count / Total Desk Count."
