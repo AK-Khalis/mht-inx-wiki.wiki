@@ -8,6 +8,8 @@ Desks is a comprehensive system designed for creating and managing floor maps an
 
 # 1. Floor Management
 
+Admin users can create, modify, delete, and view floor details. Regular users can only floor listing.
+
 ## 1.1 Floor Listing
 
 - Users can view a list of floors.
