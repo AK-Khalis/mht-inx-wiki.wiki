@@ -13,6 +13,9 @@ Regular users can only view floor details.
 ## 1.1 How to add a Floor Map?
 
 1. Click on the "Add Floor Map" button.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor1.png)
+
 2. A modal window will appear.
 3. Provide floor details, including floor name, including clusters, and upload a floor image.
 4. Click the "Save" button to add the new floor details to the listing.
