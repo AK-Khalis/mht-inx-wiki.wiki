@@ -1,5 +1,3 @@
-# Desks Management
-
 ## Introduction
 
 Desks is a comprehensive system designed for creating and managing floor maps and desks within those floors. Users can access detailed information about desk status, including occupancy, temperature, and humidity. Admin users have the additional capabilities of creating, modifying, and deleting floors and desks, while other users are limited to viewing floor listings and desk statuses.
