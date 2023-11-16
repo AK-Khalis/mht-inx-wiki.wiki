@@ -150,21 +150,45 @@ Regular users can only view desks and their status.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk4_2.png)
 
-# 3 Unassigned Desk Management
+# 3. Unassigned Desk Management
 
 The system detects all available desk nodes on the instance, allowing admin users to manage them.
 
 ## Where to Find Unassigned Desk Nodes and How to Add to Floor?
 
 1. View the unassigned desks list on the floor management page.
-2. Admin can add a desk to the desired floor or copy the serial number and add the desk following the steps in "[How to Add a Desk to the Floor](#21-how-to-add-a-desk-to-the-floor)" section.
-3. Click the "+" icon on the unassigned node.
-4. If there's only one floor, the desk will be automatically selected for that floor.
-5. If multiple floors exist, a modal will appear to select the floor. Click "Add" after selecting the floor.
-6. Admin user can click the location of the desk on the floor map, fill in other details, and click "Add Desk."
-7. View the added desk on the specific floor.
 
-# 4 Desk Marker Colors and Occupancy Status
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/deskun1.png)
+
+2. Admin can add a desk to the desired floor or copy the serial number and add the desk following the steps in "[How to Add a Desk to the Floor](#21-how-to-add-a-desk-to-the-floor)" section.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/deskun2.png)
+
+3. Click the "+" icon on the unassigned node.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/deskun3.png)
+
+4. If there's only one floor, the desk will be automatically selected for that floor.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/deskun4.png)
+
+5. If multiple floors exist, a modal will appear to select the floor. Click "Add to Floor" after selecting the floor.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/deskun5.png)
+
+6. Admin user can click the location of the desk on the floor map with an info
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/deskun6.png)
+
+7. Fill other details, and click the "Save" button
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/deskun7.png)
+
+8. View the added desk on the specific floor.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/deskun8.png)
+
+# 4. Desk Marker Colors and Occupancy Status
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk5.png)
 
@@ -173,7 +197,7 @@ The system detects all available desk nodes on the instance, allowing admin user
 - Orange: Desk is active and occupied.
 - Red: Desk is active, but there is a sensor error.
 
-# 5 Summary View of Floor
+# 5. Summary View of Floor
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk6.png)
 
