@@ -80,7 +80,7 @@ Regular users can only view desks and their status.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor_desks.png)
 
-## 2.1 [How to Add a Desk to the Floor](#how-to-add-a-desk-to-the-floor)
+## 2.1 How to Add a Desk to the Floor
 
 1. Admin users can click on the desired location to add a desk.
 2. A popover will appear.
