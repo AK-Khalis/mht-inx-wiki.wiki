@@ -80,7 +80,7 @@ Regular users can only view desks and their status.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor_desks.png)
 
-## 2.1 How to Add a Desk to the Floor{#how-to-add-a-desk-to-the-floor}
+## 2.1 How to Add a Desk to the Floor
 
 1. Admin users can click on the desired location to add a desk.
 2. A popover will appear.
@@ -157,7 +157,7 @@ The system detects all available desk nodes on the instance, allowing admin user
 ## Where to Find Unassigned Desk Nodes and How to Add to Floor?
 
 1. View the unassigned desks list on the floor management page.
-2. Admin can add a desk to the desired floor or copy the serial number and add the desk following the steps in "[How to Add a Desk to the Floor](#how-to-add-a-desk-to-the-floor)" section.
+2. Admin can add a desk to the desired floor or copy the serial number and add the desk following the steps in "[How to Add a Desk to the Floor](#user-content-21-how-to-add-a-desk-to-the-floorhow-to-add-a-desk-to-the-floor)" section.
 3. Click the "+" icon on the unassigned node.
 4. If there's only one floor, the desk will be automatically selected for that floor.
 5. If multiple floors exist, a modal will appear to select the floor. Click "Add" after selecting the floor.
