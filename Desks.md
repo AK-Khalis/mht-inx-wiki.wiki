@@ -157,7 +157,7 @@ The system detects all available desk nodes on the instance, allowing admin user
 ## Where to Find Unassigned Desk Nodes and How to Add to Floor?
 
 1. View the unassigned desks list on the floor management page.
-2. Admin can add a desk to the desired floor or copy the serial number and add the desk following the steps in "[How to Add a Desk to the Floor](#user-content-21-how-to-add-a-desk-to-the-floorhow-to-add-a-desk-to-the-floor)" section.
+2. Admin can add a desk to the desired floor or copy the serial number and add the desk following the steps in "[How to Add a Desk to the Floor](#21-how-to-add-a-desk-to-the-floor)" section.
 3. Click the "+" icon on the unassigned node.
 4. If there's only one floor, the desk will be automatically selected for that floor.
 5. If multiple floors exist, a modal will appear to select the floor. Click "Add" after selecting the floor.
