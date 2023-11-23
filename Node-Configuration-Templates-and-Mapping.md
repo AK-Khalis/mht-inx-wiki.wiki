@@ -56,7 +56,7 @@ For 2 Out Node
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct6.png)
 
 For Super Node
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ns71.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nse71.png)
 
    - Make the necessary changes and click the "Save" button to modify the template.
 
