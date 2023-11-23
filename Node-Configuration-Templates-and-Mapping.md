@@ -2,19 +2,19 @@
 
 ## Overview
 
-Node configuration templates allow the admin user to define default properties for different types of nodes in the system. There are two types of nodes: ~"2 Out Node"~ (Regular Node) and ~"Supernode."~ The configuration and mapping options are accessible in the Configuration menu on the left side panel.
+Node configuration templates allow the admin user to define default properties for different types of nodes in the system. There are two types of nodes: "**2 Out Node (Regular Node)**" and "**Supernode**". The configuration and mapping options are accessible in the Configuration menu on the left side panel.
 
-## Creating a Node Configuration Template
+## How to create a Node Configuration Template?
 
 ### 1. 2 Out Node (Regular Node)
 
-   - Click on the "Create Super Node Template" button.
+   - Click on the "**Create 2 Out Node Template**" button.
    - A modal will appear to configure default properties.
    - Click the "Save" button to create a new template, listed in the Template list table.
 
 ### 2. Supernode
 
-   - Click on the "Create 2 Out Node Template" button.
+   - Click on the "**Create Super Node Template**" button.
    - A modal will appear to configure default properties.
    - Click the "Save" button to create a new template, listed in the Template list table.
 
@@ -22,13 +22,13 @@ Node configuration templates allow the admin user to define default properties f
 
    - The listing provides limited information. Click on the eye icon to view detailed information about a specific template.
 
-## Editing a Node Configuration Template
+## How to edit a Node Configuration Template?
 
    - Click on the edit pencil icon in the listing against the template.
    - A modal for the type of node with default configuration properties will appear.
    - Make the necessary changes and click the "Save" button to modify the template.
 
-## Deleting a Node Configuration Template
+## How to delete a Node Configuration Template?
 
    - Click on the delete trash icon against the template in the list.
    - A confirmation modal will appear to delete the template.
@@ -40,7 +40,7 @@ Node configuration templates allow the admin user to define default properties f
 
 Node template mapping allows the admin user to map a defined template to a node, enabling the node to inherit its default properties from the template.
 
-## Creating a New Mapping
+## How to map template to Node(s)?
 
    - Click on the "Create New Config Mapping" button.
    - The Config Mapping modal window will appear.
@@ -49,13 +49,13 @@ Node template mapping allows the admin user to map a defined template to a node,
    - Click the "Save" button to map the selected template to the target node(s).
    - The mapping will be displayed in the listing.
 
-## Modifying Node Template Mapping
+## How to modify the Node Template Mapping?
 
    - Click on the edit pencil icon against the node mapping in the listing.
    - The Config Mapping modal window with saved details will appear.
    - Modify the details and click the "Save" button to apply changes.
 
-## Removing a Node Configuration Template Mapping
+## How to remove a Node Configuration Mapping?
 
    - Click on the delete trash icon against the template in the list.
    - A confirmation modal will appear to delete the mapping.
