@@ -78,23 +78,46 @@ For Super Node
 
 Node template mapping allows the admin user to map a defined template to a node, enabling the node to inherit its default properties from the template.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ntm1.png)
+
 ## How to map template to Node(s)?
 
    - Click on the "**Create New Config Mapping**" button.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ntm2.png)
+
    - The Config Mapping modal window will appear.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ntm3.png)
+
    - Enter a Mapping Name and select a Template from the dropdown.
    - Select target Node(s).
    - Click the "Save" button to map the selected template to the target node(s).
    - The mapping will be displayed in the listing.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ntm31.png)
+
+
 ## How to modify the Node Template Mapping?
 
    - Click on the edit pencil icon against the node mapping in the listing.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ntm4.png)
+
    - The Config Mapping modal window with saved details will appear.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ntm5.png)
+
    - Modify the details and click the "Save" button to apply changes.
 
 ## How to remove a Node Configuration Mapping?
 
    - Click on the delete trash icon against the template in the list.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ntm6.png)
+
    - A confirmation modal will appear to delete the mapping.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ntm7.png)
+
    - After confirmation, the template mapping will be deleted and removed from the listing.
