@@ -42,7 +42,7 @@ Node template mapping allows the admin user to map a defined template to a node,
 
 ## How to map template to Node(s)?
 
-   - Click on the "Create New Config Mapping" button.
+   - Click on the "**Create New Config Mapping**" button.
    - The Config Mapping modal window will appear.
    - Enter a Mapping Name and select a Template from the dropdown.
    - Select target Node(s).
