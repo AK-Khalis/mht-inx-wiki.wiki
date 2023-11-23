@@ -2,7 +2,7 @@
 
 ## Overview
 
-Node configuration templates allow the admin user to define default properties for different types of nodes in the system. There are two types of nodes: *"2 Out Node"* (Regular Node) and *"Supernode."* The configuration and mapping options are accessible in the Configuration menu on the left side panel.
+Node configuration templates allow the admin user to define default properties for different types of nodes in the system. There are two types of nodes: ~"2 Out Node"~ (Regular Node) and ~"Supernode."~ The configuration and mapping options are accessible in the Configuration menu on the left side panel.
 
 ## Creating a Node Configuration Template
 
