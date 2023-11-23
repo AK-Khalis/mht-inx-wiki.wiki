@@ -4,6 +4,8 @@
 
 Node configuration templates allow the admin user to define default properties for different types of nodes in the system. There are two types of nodes: "**2 Out Node (Regular Node)**" and "**Supernode**". The configuration and mapping options are accessible in the Configuration menu on the left side panel.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct1.png)
+
 ## How to create a Node Configuration Template?
 
 ### 1. 2 Out Node (Regular Node)
