@@ -11,29 +11,65 @@ Node configuration templates allow the admin user to define default properties f
 ### 1. 2 Out Node (Regular Node)
 
    - Click on the "**Create 2 Out Node Template**" button.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct2.png)
+
    - A modal will appear to configure default properties.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct3.png)
+
    - Click the "Save" button to create a new template, listed in the Template list table.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct4.png)
 
 ### 2. Supernode
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ns51.png)
+
    - Click on the "**Create Super Node Template**" button.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ns52.png)
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ns53.png)
+
    - A modal will appear to configure default properties.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ns54.png)
+
    - Click the "Save" button to create a new template, listed in the Template list table.
 
 ## Viewing Template Details
 
    - The listing provides limited information. Click on the eye icon to view detailed information about a specific template.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct7.png)
+
 ## How to edit a Node Configuration Template?
 
    - Click on the edit pencil icon in the listing against the template.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct5.png)
+
    - A modal for the type of node with default configuration properties will appear.
+
+For 2 Out Node
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct6.png)
+
+For Super Node
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct71.png)
+
    - Make the necessary changes and click the "Save" button to modify the template.
 
 ## How to delete a Node Configuration Template?
 
    - Click on the delete trash icon against the template in the list.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct8.png)
+
    - A confirmation modal will appear to delete the template.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct9.png)
+
    - After confirmation, the template will be deleted and removed from the listing.
 
 # Node Template Mapping
