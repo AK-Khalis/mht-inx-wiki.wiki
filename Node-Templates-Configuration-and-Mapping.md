@@ -6,7 +6,7 @@ Node configuration templates allow the admin user to define default properties f
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct1.png)
 
-## How to create a Node Configuration Template?
+## How to create a Node Configuration Template Configuration?
 
 ### 1. 2 Out Node (Regular Node)
 
