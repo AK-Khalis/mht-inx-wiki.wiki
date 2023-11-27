@@ -22,7 +22,6 @@ sel -
 "inx/actuators" "actuator[channel]" "" "[sel]"
 ```
 
-* actuatornum can be 1 or 2
 * Sel are
 * 1: 12V CV
 * 2: 24V CV
