@@ -12,12 +12,10 @@ sel -
 * 255: disabled
 
 # Constant Voltage
-* resource - inx/actuators
-* context - "actuator[actuatornum]" # actuatornum can be 1 or 2
-* query - ""
-* cdata - "[sel]"  
+"inx/actuators" "actuator[actuatornum]" "" "[sel]"
 
-Possible values for sel are
+actuatornum can be 1 or 2
+Sel are
 * 1: 12V CV
 * 2: 24V CV
 * 3: 36V CV
