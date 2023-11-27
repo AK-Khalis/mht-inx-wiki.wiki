@@ -1,6 +1,7 @@
 All following COAP commands are in the following format. All words in [] are placeholders.
+```
 "resource" "context" "query" "cdata"
-
+```
 COAP command has to be sent to both channels for Regular nodes if command is sent to actuator
 
 # Global Placeholder Values
