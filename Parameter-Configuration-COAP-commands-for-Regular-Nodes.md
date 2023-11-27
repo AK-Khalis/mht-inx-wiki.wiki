@@ -81,9 +81,17 @@ Send to both channels
 Send to selected channels
 ```
 "inx/actuators" "actuator[channel]" "fadetime" "[fadetime]"
-
+```
 # Feature - Channel Detection
 
 ```
+```
+# Input - Motion Policy
 
 ```
+"inx/actuators" "actuator[channel]" "motdsbl" "[sel]"
+```
+Possible values for sel are 
+* 3 - Disable motion
+* 33 - Enable motion
+
