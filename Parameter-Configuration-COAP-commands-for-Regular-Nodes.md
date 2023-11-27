@@ -1,4 +1,5 @@
 All following COAP commands are in the following format
+
 "resource" "context" "query" "cdata"
 
 # Constant Current
