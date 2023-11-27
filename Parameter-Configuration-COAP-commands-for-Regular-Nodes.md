@@ -57,7 +57,7 @@ Possible values for sel are
 
 # Application - Node Extender
 ```
-"inx/actuators" "actuator[channel]" "" "[maxwatt]"
+"inx/network" "cmd" "" "set_cccv 3 5"
 ```
 
 # Application - Desk
