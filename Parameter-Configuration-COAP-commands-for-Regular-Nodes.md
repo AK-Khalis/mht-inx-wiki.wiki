@@ -1,11 +1,13 @@
 All following COAP commands are in the following format. All words in [] are placeholders.
-
 "resource" "context" "query" "cdata"
+
+# Global placeholders
+* actuatornum - can be 1 or 2 for Regular nodes
 
 # Constant Current
 "inx/actuators" "actuator[actuatornum]" "" "[sel]"
 
-actuatornum - can be 1 or 2
+
 sel -
 * -1: CC Linear
 * 0: CC PWM
@@ -42,7 +44,8 @@ Possible values for sel are
 * 101 - disable
 
 # Application - Maxwatt
-"inx/actuators" "actuator[actuatornum]" "" "[maxwatt]"  
+"inx/actuators" "actuator[actuatornum]" "" "[maxwatt]"
+
 
 # Application - Emergency
 "inx/event" "attune" "" "[sel]" 
