@@ -1,4 +1,4 @@
-All following COAP commands are in the following format
+All following COAP commands are in the following format. All words in [] are placeholders.
 
 "resource" "context" "query" "cdata"
 
@@ -35,20 +35,14 @@ sel -
 # Application - Regular
 
 # Application - AT
-* resource - "inx/event"
-* context - "attune"
-* query - ""
-* cdata - "[sel]" 
+"inx/event" "attune" "" "[sel]" 
 
 Possible values for sel are 
 * 100 - enable
 * 101 - disable
 
 # Application - Maxwatt
-* resource - inx/actuators
-* context - "actuator[actuatornum]" # actuatornum can be 1 or 2
-* query - ""
-* cdata - "[maxwatt]"  
+"inx/actuators" "actuator[actuatornum]" "" "[maxwatt]"  
 
 # Application - Emergency
 resource - "inx/event"
