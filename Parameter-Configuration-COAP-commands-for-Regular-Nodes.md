@@ -55,14 +55,17 @@ Possible values for sel are
 "inx/actuators" "actuator[channel]" "" "[maxwatt]"
 ```
 
-# Application - Node Extender
-```
-"inx/network" "cmd" "" "set_cccv 3 5"
-```
-
 # Application - Desk
 ```
-"inx/actuators" "actuator[channel]" "" "[maxwatt]"
+"inx/network" "cmd" "" "set_cccv [sel] 5"
+```
+Possible values for sel
+* 1 - Table
+* 2 - USBC
+* 3 - Both
+
+# Application - Node Extender
+```
 ```
 
 # Application - VAV
