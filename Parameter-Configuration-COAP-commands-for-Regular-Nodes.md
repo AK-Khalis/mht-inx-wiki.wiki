@@ -90,6 +90,7 @@ Send to selected channels
 
 ```
 "inx/actuators" "actuator[channel]" "motdsbl" "[sel]"
+Send to both channels
 ```
 Possible values for sel are 
 * 3 - Disable motion
