@@ -77,9 +77,13 @@ Send to both channels
 "inx/actuators" "actuator[channel] "maxw" "554"
 "inx/network" "cmd" "" "set_dim [channel] 50"
 ```
-
-# Application - Fade
+# Feature - Fade
 Send to selected channels
 ```
 "inx/actuators" "actuator[channel]" "fadetime" "[fadetime]"
+
+# Feature - Channel Detection
+
+```
+
 ```
