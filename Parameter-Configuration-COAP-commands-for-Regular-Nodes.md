@@ -57,8 +57,9 @@ Possible values for sel are
 "inx/actuators" "actuator[channel]" "" "[maxwatt]"
 
 # Application - Emergency
+Send to both channels
 ```
-"inx/actuators" "actuator[channel" "cccv" "10"
+"inx/actuators" "actuator[channel]" "cccv" "10"
 "inx/actuators" "actuator[channel] "maxw" "554"
 "inx/network" "cmd" "" "set_dim 1 50"
 ```
