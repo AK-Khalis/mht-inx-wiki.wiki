@@ -12,7 +12,7 @@ COAP command has to be sent to both channels for Regular nodes if command is sen
 "inx/actuators" "actuator[channel]" "" "[sel]"
 ```
 
-sel -
+Possible values for sel are
 * -1: CC Linear
 * 0: CC PWM
 * 255: disabled
@@ -22,7 +22,7 @@ sel -
 "inx/actuators" "actuator[channel]" "" "[sel]"
 ```
 
-* Sel are
+* Possible values for sel are
 * 1: 12V CV
 * 2: 24V CV
 * 3: 36V CV
