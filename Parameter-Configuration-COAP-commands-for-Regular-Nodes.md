@@ -56,7 +56,7 @@ Possible values for sel
 
 # Application - Node Extender
 ```
-"inx/actuators" "actuator[channel]" "" "set_vav [channel] 50"
+
 ```
 
 # Application - VAV
