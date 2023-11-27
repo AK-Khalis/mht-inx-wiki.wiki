@@ -14,8 +14,8 @@ sel -
 # Constant Voltage
 "inx/actuators" "actuator[actuatornum]" "" "[sel]"
 
-actuatornum can be 1 or 2
-Sel are
+* actuatornum can be 1 or 2
+* Sel are
 * 1: 12V CV
 * 2: 24V CV
 * 3: 36V CV
