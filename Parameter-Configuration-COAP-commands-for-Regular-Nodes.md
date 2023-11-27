@@ -2,11 +2,12 @@ All following COAP commands are in the following format. All words in [] are pla
 "resource" "context" "query" "cdata"
 
 # Global Placeholder Values
-* actuatornum - can be 1 or 2 for Regular nodes
+* channel - can be 1 or 2 for Regular nodes
 
 # Constant Current
-"inx/actuators" "actuator[actuatornum]" "" "[sel]"
+Send to both channels
 
+"inx/actuators" "actuator[channel]" "" "[sel]"
 
 sel -
 * -1: CC Linear
@@ -14,7 +15,7 @@ sel -
 * 255: disabled
 
 # Constant Voltage
-"inx/actuators" "actuator[actuatornum]" "" "[sel]"
+"inx/actuators" "actuator[channel]" "" "[sel]"
 
 * actuatornum can be 1 or 2
 * Sel are
@@ -44,7 +45,7 @@ Possible values for sel are
 * 101 - disable
 
 # Application - Maxwatt
-"inx/actuators" "actuator[actuatornum]" "" "[maxwatt]"
+"inx/actuators" "actuator[channel]" "" "[maxwatt]"
 
 
 # Application - Emergency
