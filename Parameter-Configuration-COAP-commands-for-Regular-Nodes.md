@@ -1,7 +1,7 @@
 
 # Constant Current
 * resource - inx/actuators
-* context - "actuator<actuatornum>" can be 1-2
+* context - "actuator[actuatornum]" can be 1-2
 * query - ""
 * cdata - "<sel>" 
  
