@@ -87,10 +87,8 @@ Send to selected channels
 ```
 ```
 # Input - Motion Policy
-
 ```
-"inx/actuators" "actuator[channel]" "motdsbl" "[sel]"
-Send to both channels
+"inx/actuators" "motdsbl" "" "[sel]"
 ```
 Possible values for sel are 
 * 3 - Disable motion
