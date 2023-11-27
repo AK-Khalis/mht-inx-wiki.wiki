@@ -42,7 +42,7 @@ Possible values for sel are
 
 # Application - Maxwatt
 ```
-"inx/actuators/actuator[channel]" "maxwatt" "" "[maxwatt]"
+"inx/network" "cmd" "" "set_max_watt [maxwatt]"
 ```
 
 # Application - Desk
@@ -97,3 +97,13 @@ Possible values for sel are
 Possible values for sel are 
 * AT
 * RGBW
+
+# Input Selection
+
+```
+"inx/sensors/input[channel]" "sentype" "" "[sel]"
+```
+Possible values for sel are 
+* INPUT_LH
+* INPUT_HL
+* INPUT_LH_OR_HL
