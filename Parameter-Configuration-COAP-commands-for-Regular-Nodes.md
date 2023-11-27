@@ -3,7 +3,7 @@
 * resource - inx/actuators
 * context - "actuator[actuatornum]" can be 1-2
 * query - ""
-* cdata - "<sel>" 
+* cdata - "[sel]" 
  
 Possible values for sel are 
 * -1: CC Linear
@@ -12,10 +12,11 @@ Possible values for sel are
 
 # Constant Voltage
 * resource - inx/actuators
-* context - actuator<actuatornum> # actuatornum can be 1 or 2 for Regular nodes
+* context - "actuator[actuatornum]" # actuatornum can be 1 or 2 for Regular nodes
 * query - ""
-* cdata - "<sel>"  
-* sel can be 
+* cdata - "[sel]"  
+
+Possible values for sel are
 * 1: 12V CV
 * 2: 24V CV
 * 3: 36V CV
@@ -35,10 +36,10 @@ Possible values for sel are
 # Application - Regular
 
 # Application - AT
-* resource - inx/event
-* context - attune
+* resource - "inx/event"
+* context - "attune"
 * query - ""
-* cdata - "<sel>" 
+* cdata - "[sel]" 
 
 Possible values for sel are 
 * 100 - enable
