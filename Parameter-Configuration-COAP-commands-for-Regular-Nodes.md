@@ -7,7 +7,9 @@ COAP command has to be sent to both channels for Regular nodes if command is sen
 * channel - can be 1 or 2 for Regular nodes
 
 # Constant Current
+```
 "inx/actuators" "actuator[channel]" "" "[sel]"
+```
 
 sel -
 * -1: CC Linear
@@ -15,7 +17,9 @@ sel -
 * 255: disabled
 
 # Constant Voltage
+```
 "inx/actuators" "actuator[channel]" "" "[sel]"
+```
 
 * actuatornum can be 1 or 2
 * Sel are
@@ -38,23 +42,33 @@ sel -
 # Application - Regular
 
 # Application - AT
+```
 "inx/event" "attune" "" "[sel]" 
+```
 
 Possible values for sel are 
 * 100 - enable
 * 101 - disable
 
 # Application - Maxwatt
+```
 "inx/actuators" "actuator[channel]" "" "[maxwatt]"
+```
 
 # Application - Node Extender
+```
 "inx/actuators" "actuator[channel]" "" "[maxwatt]"
+```
 
 # Application - Desk
+```
 "inx/actuators" "actuator[channel]" "" "[maxwatt]"
+```
 
 # Application - VAV
+```
 "inx/actuators" "actuator[channel]" "" "[maxwatt]"
+```
 
 # Application - Emergency
 Send to both channels
