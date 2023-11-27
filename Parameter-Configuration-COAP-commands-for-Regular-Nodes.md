@@ -1,18 +1,18 @@
+All following COAP commands are in the following format
+"resource" "context" "query" "cdata"
 
 # Constant Current
-* resource - inx/actuators
-* context - "actuator[actuatornum]" can be 1-2
-* query - ""
-* cdata - "[sel]" 
- 
-Possible values for sel are 
+"inx/actuators" "actuator[actuatornum]" "" "[sel]"
+
+actuatornum - can be 1 or 2
+sel -
 * -1: CC Linear
 * 0: CC PWM
 * 255: disabled
 
 # Constant Voltage
 * resource - inx/actuators
-* context - "actuator[actuatornum]" # actuatornum can be 1 or 2 for Regular nodes
+* context - "actuator[actuatornum]" # actuatornum can be 1 or 2
 * query - ""
 * cdata - "[sel]"  
 
@@ -37,6 +37,22 @@ Possible values for sel are
 
 # Application - AT
 * resource - "inx/event"
+* context - "attune"
+* query - ""
+* cdata - "[sel]" 
+
+Possible values for sel are 
+* 100 - enable
+* 101 - disable
+
+# Application - Maxwatt
+* resource - inx/actuators
+* context - "actuator[actuatornum]" # actuatornum can be 1 or 2
+* query - ""
+* cdata - "[maxwatt]"  
+
+# Application - Emergency
+resource - "inx/event"
 * context - "attune"
 * query - ""
 * cdata - "[sel]" 
