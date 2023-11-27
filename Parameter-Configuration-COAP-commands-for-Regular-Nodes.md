@@ -1,10 +1,10 @@
 All following COAP commands are in the following format. All words in [] are placeholders.
 "resource" "context" "query" "cdata"
 
+COAP command has to be sent to both channels for Regular nodes if command is sent to actuator
+
 # Global Placeholder Values
 * channel - can be 1 or 2 for Regular nodes
-
-COAP command has to be sent to both channels for Regular nodes if command is sent to actuator
 
 # Constant Current
 "inx/actuators" "actuator[channel]" "" "[sel]"
@@ -57,8 +57,6 @@ Possible values for sel are
 "inx/actuators" "actuator[channel]" "" "[maxwatt]"
 
 # Application - Emergency
-"inx/event" "attune" "" "[sel]" 
-
-Possible values for sel are 
-* 100 - enable
-* 101 - disable
+"inx/actuators" "actuator[channel" "cccv" "10"
+"inx/actuators" "actuator[channel] "maxw" "554"
+"inx/network" "cmd" "" "set_dim 1 50"
