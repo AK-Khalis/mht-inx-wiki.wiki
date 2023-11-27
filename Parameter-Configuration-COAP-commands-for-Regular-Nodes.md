@@ -22,7 +22,7 @@ Possible values for sel are
 "inx/actuators" "actuator[channel]" "" "[sel]"
 ```
 
-* Possible values for sel are
+Possible values for sel are
 * 1: 12V CV
 * 2: 24V CV
 * 3: 36V CV
