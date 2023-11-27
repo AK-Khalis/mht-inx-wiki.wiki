@@ -65,12 +65,14 @@ Possible values for sel
 ```
 
 # Application - Emergency
-Send to both channels
+
 ```
-"inx/actuators/actuator[channel]" "cccv" "" "10"
-"inx/actuators/actuator[channel] "maxw" "" "554"
-"inx/network" "cmd" "" "set_dim [channel] 50"
+"inx,sensors,sensor1" "dlight" "" "[sel]"
 ```
+Possible values for sel are 
+* 12 (Enable)
+* 13 (Disable)
+
 # Feature - Fade
 Send to selected channels
 ```
