@@ -9,7 +9,7 @@ COAP command has to be sent to both channels for Regular nodes if command is sen
 
 # Constant Current
 ```
-"inx/actuators/actuator[channel]" "cccv" "" "[sel]"
+"inx/network" "cmd" "" "set_cccv [channel] [sel]"
 ```
 
 Possible values for sel are
@@ -19,7 +19,7 @@ Possible values for sel are
 
 # Constant Voltage
 ```
-"inx/actuators/actuator[channel]" "cccv" "" "[sel]"
+"inx/network" "cmd" "" "set_cccv [channel] [sel]"
 ```
 
 Possible values for sel are
