@@ -1,7 +1,7 @@
 All following COAP commands are in the following format. All words in [] are placeholders.
 "resource" "context" "query" "cdata"
 
-# Global placeholders
+# Global Placeholder Values
 * actuatornum - can be 1 or 2 for Regular nodes
 
 # Constant Current
