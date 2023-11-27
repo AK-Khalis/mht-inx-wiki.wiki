@@ -45,10 +45,7 @@ Possible values for sel are
 "inx/actuators" "actuator[actuatornum]" "" "[maxwatt]"  
 
 # Application - Emergency
-resource - "inx/event"
-* context - "attune"
-* query - ""
-* cdata - "[sel]" 
+"inx/event" "attune" "" "[sel]" 
 
 Possible values for sel are 
 * 100 - enable
