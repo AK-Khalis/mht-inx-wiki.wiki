@@ -89,3 +89,11 @@ Possible values for sel are
 * 3 - Disable motion
 * 33 - Enable motion
 
+# Color control 
+
+```
+"inx/network" "cmd" "" "clear_color_group [channel] [sel]"
+```
+Possible values for sel are 
+* AT
+* RGBW
