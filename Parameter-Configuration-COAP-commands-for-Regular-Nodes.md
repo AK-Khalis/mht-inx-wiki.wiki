@@ -1,7 +1,7 @@
 
 # Constant Current
 * resource - inx/actuators
-* context - <actuatornum> # can be 1-2 for Regular and 1-8 for Super nodes
+* context - "actuator<actuatornum>" can be 1-2
 * query - ""
 * cdata - "<sel>" 
  
