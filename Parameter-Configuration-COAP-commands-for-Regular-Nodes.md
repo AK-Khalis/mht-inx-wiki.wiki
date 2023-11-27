@@ -4,9 +4,9 @@ All following COAP commands are in the following format. All words in [] are pla
 # Global Placeholder Values
 * channel - can be 1 or 2 for Regular nodes
 
-# Constant Current
-Send to both channels
+COAP command has to be sent to both channels for Regular nodes if command is sent to actuator
 
+# Constant Current
 "inx/actuators" "actuator[channel]" "" "[sel]"
 
 sel -
@@ -47,6 +47,14 @@ Possible values for sel are
 # Application - Maxwatt
 "inx/actuators" "actuator[channel]" "" "[maxwatt]"
 
+# Application - Node Extender
+"inx/actuators" "actuator[channel]" "" "[maxwatt]"
+
+# Application - Desk
+"inx/actuators" "actuator[channel]" "" "[maxwatt]"
+
+# Application - VAV
+"inx/actuators" "actuator[channel]" "" "[maxwatt]"
 
 # Application - Emergency
 "inx/event" "attune" "" "[sel]" 
@@ -54,4 +62,3 @@ Possible values for sel are
 Possible values for sel are 
 * 100 - enable
 * 101 - disable
-
