@@ -1,4 +1,4 @@
-All following COAP commands are in the following format. All words in [] are placeholders.
+All following COAP commands are in the following format. All words in [] are placeholders. All commands are PUT commands
 ```
 "resource" "context" "query" "cdata"
 ```
@@ -9,7 +9,7 @@ COAP command has to be sent to both channels for Regular nodes if command is sen
 
 # Constant Current
 ```
-"inx/network" "cmd" "" "set_cccv [channel] [sel]"
+"inx/actuators/actuator[channel]" "cccv" "" "[sel]"
 ```
 
 Possible values for sel are
@@ -19,7 +19,7 @@ Possible values for sel are
 
 # Constant Voltage
 ```
-"inx/network" "cmd" "" "set_cccv [channel] [sel]"
+"inx/actuators/actuator[channel]" "cccv" "" "[sel]"
 ```
 
 Possible values for sel are
@@ -42,17 +42,17 @@ Possible values for sel are
 
 # Application - Maxwatt
 ```
-"inx/network" "cmd" "" "set_max_watt [maxwatt]"
+"inx/actuators/actuator[channel]" "maxw" "" "[maxwatt]"
 ```
 
 # Application - Desk
 ```
-"inx/network" "cmd" "" "set_cccv [sel] 5"
+"inx/actuators/actuator[channel]" "cccv" "" "[sel]"
 ```
 Possible values for sel
-* 1 - Table
-* 2 - USBC
-* 3 - Both
+* 5 - Table
+* 6 - USBC
+* 8 - Both ?
 
 # Application - Node Extender
 ```
