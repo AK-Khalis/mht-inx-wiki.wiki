@@ -61,7 +61,7 @@ Possible values for sel
 
 # Application - VAV
 ```
-"inx/network" "cmd" "" "set_vav [channel] 50"
+"inx/actuators/actuator[channel]" "cccv" "" "11"
 ```
 
 # Application - Emergency
