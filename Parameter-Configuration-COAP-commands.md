@@ -13,8 +13,7 @@ COAP command has to be sent to both channels for Regular nodes if command is sen
 ```
 
 Possible values for sel are
-* -1: CC Linear
-* 0: CC PWM
+* 0: CC 
 * 255: disabled
 
 # Constant Voltage
@@ -42,7 +41,7 @@ Possible values for sel are
 
 # Application - Maxwatt
 ```
-"inx/actuators/actuator[channel]" "maxw" "" "[maxwatt]"
+"inx,actuators,actuator[channel]" "maxw" "" "[maxwatt]"
 ```
 
 # Application - Desk
@@ -52,12 +51,16 @@ Possible values for sel are
 Possible values for sel
 * 5 - Table
 * 6 - USBC
-* 8 - Both ?
+
 
 # Application - Node Extender
 ```
+"inx/actuators/actuator[channel]" "cccv" "" "[sel]"
 
 ```
+Possible values for sel
+* 7 - if CC 
+* 14 - if CV 
 
 # Application - VAV
 ```
