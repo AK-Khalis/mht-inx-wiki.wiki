@@ -84,8 +84,11 @@ Send to selected channels
 # Feature - Channel Detection
 
 ```
+"inx/actuators/actuator[channel]" "lightonen" "" "[sel]"
 ```
-# Input - Motion Policy
+Possible values for sel are 
+enable : "true,rel,10,2"
+disable : "false"
 
 ```
 "inx/actuators" "motdsbl" "" "[sel]"
