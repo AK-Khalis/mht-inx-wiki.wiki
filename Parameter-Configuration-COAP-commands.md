@@ -90,12 +90,24 @@ Possible values for sel are
 enable : "true,rel,10,2"
 disable : "false"
 
+# Motion  - policy 
+
 ```
 "inx/actuators" "motdsbl" "" "[sel]"
 ```
 Possible values for sel are 
 * 3 - Disable motion
 * 33 - Enable motion
+
+# Motion  - Follow me  
+
+```
+"inx/network" "cmd" "" "set_ws [sel]"
+```
+Possible values for sel are 
+* 0 - disable 
+* 1 - Enable
+* 2 - reverse wiring 
 
 # Color control 
 
