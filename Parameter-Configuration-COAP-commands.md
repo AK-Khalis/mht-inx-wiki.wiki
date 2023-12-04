@@ -107,7 +107,7 @@ Possible values for sel are
 Possible values for sel are 
 * 0 - disable 
 * 1 - Enable
-* 2 - reverse wiring 
+* 2 - Enable reverse wiring 
 
 # Color control 
 
