@@ -32,7 +32,7 @@ Possible values for sel are
 
 # Application - AT
 ```
-"inx/network" "attune" "" "[sel]" 
+"inx/network" "autotune" "" "[sel]" 
 ```
 
 Possible values for sel are 
