@@ -27,14 +27,40 @@ Node configuration templates allow the admin user to define default properties f
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ns51.png)
 
    - Click on the "**Create Super Node Template**" button.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ns52.png)
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ns53.png)
-
    - A modal will appear to configure default properties.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ns54.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/sn01.png)
+
+   - Fill template name and CC / CV details
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/sn02.png)
+
+   - Fill template name and Color Control details
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/sn03.png)
+
+   - Fill max watt details, Total max watt of alla channel should be less than or equal to 80.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/sn04.png)
+
+   - Fill Fade time details, fade time per channel is a number between 0 and 1000
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/sn05.png)
+
+   - Fill input channel details, input has different values select one from dropdown.
+   - Occupancy Low to High has two additional parameters as below
+       - Occupied - values between 0 and 60
+       - Vacant - values between 0 and 360
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/sn06.png)
+
+   - Fill channel event action details from the dropdown.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/sn07.png)
+
+   - Fill hold time details, hold time value in between 0 and 100.
+
+   - Emergeny check is used to change mode of emergency
 
    - Click the "Save" button to create a new template, listed in the Template list table.
 
