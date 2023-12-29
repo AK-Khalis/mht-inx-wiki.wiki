@@ -35,7 +35,7 @@ Node configuration templates allow the admin user to define default properties f
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/sn02.png)
 
-   - Fill template name and Color Control details
+   - Fill Color Control details
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/sn03.png)
 
