@@ -39,7 +39,7 @@ Node configuration templates allow the admin user to define default properties f
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/sn03.png)
 
-   - Fill max watt details, Total max watt of alla channel should be less than or equal to 80.
+   - Fill max watt details, Total max watt of all channels should be less than or equal to 80.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/sn04.png)
 
@@ -82,7 +82,7 @@ For 2 Out Node
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nct6.png)
 
 For Super Node
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/nse71.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/sn08.png)
 
    - Make the necessary changes and click the "Save" button to modify the template.
 
