@@ -33,6 +33,20 @@ Input/Occupancy Sensor Name/Cluster combination can be used to rename or change 
 MHT-WS Cluster
 These fields can be used to rename and change the cluster of the Wall switch associated with the node.
 
+Once the excel file is compiled, one can upload the file into the system using the “Import schedule” button.
 
+Importing will load the records and display them in a popup where any errors in the file are highlighted and allows the user to edit the values of all the cells. Once you have made sure all edits are made (if required), then user must select the Import Action. Import has 2 options, “Replace current mapping” or “Add to current mapping”. First option allows to replace all existing mapping with the new mapping from the excel being uploaded. Second allows to append from excel to existing mapping.
+
+<img width="452" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/7696eeb4-4af9-47b2-9fca-f8f5882f8c30">
+
+Once uploaded the pull schedule shows up in a table 
+
+<img width="452" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/388a5053-d00b-4f87-a680-ae89b04dff54">
+
+The pull schedule records can be viewed and edited. To view the records under a pull schedule, click on the eye icon.
+
+<img width="22" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/e36abb9c-a273-446f-ba78-4a5dab610c56">
+
+The records are fetched and displayed.
 
 
