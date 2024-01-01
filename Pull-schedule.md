@@ -51,5 +51,22 @@ The records are fetched and displayed.
 
 <img width="452" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/8a880931-dc68-42c9-a071-30eca6fd3e61">
 
-![image](https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/3179fb21-ff84-4d67-a5af-bf9c5fa3f972)
+The download icon allows for the pull schedule to be downloaded again into excel format.
+<img width="23" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/bda28f3c-82e2-43e4-9fe7-769ddaabe4bc">
 
+The delete/trash icon allows for the pull schedule to be deleted from system.
+<img width="21" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/8c9ac4d5-c4f2-4006-bb4a-2593edb1e51d">
+
+The records fetched via the eye icon can be edited by clicking on the edit option against each record.
+<img width="29" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/46092be0-e008-420a-9475-083740bf0ead">
+<img width="452" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/5bb27807-db71-49de-a163-e59aeaeb87be">
+
+Cluster Mapping toggle (Enable/Disable)
+<img width="256" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/426e349e-3f46-47fa-a172-9706d3c4072c">
+
+For the pull schedule to be applied to the system, the Cluster Mapping toggle has to be enabled
+
+# Actual Nodes / Pull schedule
+The functionality also displays how many actual nodes exist in the system vs the count of nodes specified in the pull schedule.
+
+<img width="452" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/94749c04-0a84-4bcb-84b8-785a1eccd2d4">
