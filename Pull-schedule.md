@@ -49,4 +49,7 @@ The pull schedule records can be viewed and edited. To view the records under a 
 
 The records are fetched and displayed.
 
+<img width="452" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/8a880931-dc68-42c9-a071-30eca6fd3e61">
+
+![image](https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/3179fb21-ff84-4d67-a5af-bf9c5fa3f972)
 
