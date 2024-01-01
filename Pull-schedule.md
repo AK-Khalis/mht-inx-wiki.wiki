@@ -64,9 +64,10 @@ The records fetched via the eye icon can be edited by clicking on the edit optio
 Cluster Mapping toggle (Enable/Disable)
 <img width="256" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/426e349e-3f46-47fa-a172-9706d3c4072c">
 
-For the pull schedule to be applied to the system, the Cluster Mapping toggle has to be enabled
+For the pull schedule to be applied to the system, the Cluster Mapping toggle has to be enabled. Once enabled, please wait for 10-15 minutes for the nodes to be placed in their appropriate clusters. If you want to speed up the process, repopulate option can be used. That will organise the nodes in a few minutes instead.
 
 # Actual Nodes / Pull schedule
 The functionality also displays how many actual nodes exist in the system vs the count of nodes specified in the pull schedule.
 
 <img width="452" alt="image" src="https://github.com/AK-Khalis/mht-inx-wiki/assets/66630992/94749c04-0a84-4bcb-84b8-785a1eccd2d4">
+
