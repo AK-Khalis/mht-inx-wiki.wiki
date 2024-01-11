@@ -147,3 +147,37 @@ Node template mapping allows the admin user to map a defined template to a node,
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ntm7.png)
 
    - After confirmation, the template mapping will be deleted and removed from the listing.
+
+# Apply Node Template Log
+
+## Overview
+The Apply Node Template Log feature provides a comprehensive record of template application events for nodes. It allows Super Admins to monitor and manage the templates applied to individual nodes within the system.
+
+- Super Admins have the additional capability to access the last 100 lines of the log file directly for quick insights.
+- The log files are crucial for tracking changes, diagnosing issues, and ensuring the transparency of template applications across the system.
+- Super Admins have the additional capability to access the last 100 lines of the log file directly for quick insights.
+
+## Log Entry Details
+**Log Content:**
+   - Super Admins have the privilege to view the log entries for all nodes in the system.
+   - The log entry includes information on which template was applied to the node.
+   - It specifies the timestamp of when the template was applied.
+   - Indicates the currently applied template for the node.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/log1.png)
+
+## Log File Retrieval
+**Understanding Log Table:**
+   - Familiarize yourself with the log table structure, which displays details about template application events.
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/log2.png)
+
+## Viewing Log Files for Super Nodes
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/log3.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/log4.png)
+
+## Downloading Log Files for Super Nodes
+   - Super Admins can download log files for each node by following the steps illustrated in the provided image.
+   ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/log5.png)
+
+
