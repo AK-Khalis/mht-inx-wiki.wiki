@@ -40,6 +40,11 @@ Node replacement is a feature that enables administrators and users to replace i
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/node_replace/nr05.png)
 
+### Post-Replace Actions
+- After the replacement process is completed:
+  - The inactive node will be deleted from the system.
+  - The unassigned node selected for replacement will automatically appear in the inactive node's previously mapped cluster.
+
 ## Conclusion
 
 Node replacement is a crucial functionality that streamlines the process of updating inactive nodes within a system. The permissions associated with replacement ensure that only appropriate nodes are selected based on user roles. Following the outlined steps ensures a smooth and controlled replacement process, contributing to the efficient management of the node infrastructure.
