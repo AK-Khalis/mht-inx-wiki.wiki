@@ -14,7 +14,7 @@ Node replacement is a feature that enables administrators and users to replace i
    - Access the system or platform where nodes are managed.
    - Locate and enter the list of inactive nodes.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/node_replace/nr01.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/node_replace/nr01.png){width=50%}
 
 2. **Initiate Replacement:**
    - Identify the inactive node you want to replace.
