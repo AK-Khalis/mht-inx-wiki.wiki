@@ -7,7 +7,7 @@ The Favorite Launch Page Setup feature empowers users to customize their experie
 1. **Navigate to Inspextor Settings Page:**
    - Users begin the setup process by accessing the Inspextor settings page. This central hub provides configuration options for a tailored user experience.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/launch_page/lp_01.png)
+<img src="https://github.com/AK-Khalis/mht-inx-wiki/blob/main/launch_page/lp_01.png" alt="Image" width="50%" style="width:50%;">
 
 
 2. **Go to Dashboard Settings Area:**
