@@ -1,5 +1,3 @@
-# O3 Sensor Integration in InspeXtor
-
 ## Introduction
 O3 Sensor integration within InspeXtor offers a seamless process of incorporating third-party O3 sensors to enhance monitoring capabilities. These sensors provide crucial data such as temperature, humidity, motion detection, people count, and sound levels. The integration enables users to visualize and interpret various sensed parameters conveniently through status displays and pie charts on the dashboard. This document aims to provide a comprehensive guide on integrating, managing, and utilizing O3 sensors within InspeXtor.
 
