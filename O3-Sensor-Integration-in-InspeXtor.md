@@ -27,5 +27,14 @@ O3 Sensor integration within InspeXtor offers a seamless process of incorporatin
 - Navigate to the O3 Sensor Dashboard page within the InspeXtor interface.
 - This page provides graphical representation of the current status of the O3 sensor through pie charts, offering a visual overview of the sensed parameters.
 
+## Changing LED Ring Color of O3 Sensor
+
+InspeXtor allows users to customize the color of the O3 sensor's LED ring:
+
+- From the status page, click on the "Set RGB" button.
+- A new modal window will appear.
+- Select the desired color and click the "Publish" button to apply the changes.
+
+
 ## Conclusion
 The integration of O3 sensors into InspeXtor expands the monitoring capabilities by providing vital data regarding environmental conditions and activities. With easy-to-follow steps for addition, editing, and removal of O3 sensors, coupled with graphical representations on the dashboard, users can efficiently manage and interpret sensor data for enhanced decision-making and situational awareness.
