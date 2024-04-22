@@ -4,9 +4,13 @@
 
 An **Instance** represents a singular unit within the InspeXtor system, whether it serves a residential or business setting. The On-premise instance orchestrates the connection of various Devices (e.g., Lights, Shades, RGBW) and Sensors (e.g., Motion sensor, Steinel, O3 sensor) within the client's location.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/Design.png)
+
 ## Cloud InspeXtor Instance:
 
 Each On-premise instance is linked with a common cloud computing infrastructure referred to as **Cloud InspeXtor**. This cloud instance manages subscriptions and expiration for On-premise instances.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/cloud_onpremise.png)
 
 ## Communications between On-premise and Cloud InspeXtor Instances:
 
@@ -32,6 +36,8 @@ Communication between On-premise and Cloud InspeXtor instances occurs continuous
   - Packet is sent to PHP processor `bgprocs/processActivateInstance.php`.
   - Result data is returned to On-premise through AWS topic `inx/<ContractId>/activate`.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/InspeXtor_Activate.png)
+
 ### 2. Ping Procedure:
 
 - **On-premise Process**:
@@ -47,6 +53,8 @@ Communication between On-premise and Cloud InspeXtor instances occurs continuous
   - Packet is sent to PHP processor `bgprocs/processPingCloud.php`.
   - Result data is returned to On-premise through AWS topic `inx/<ContractId>/ping`.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/InspeXtor_ping.png)
+
 ### 3. Database Synchronization from On-premise to Cloud:
 
 - **Database Change Query Builder**:
@@ -54,6 +62,8 @@ Communication between On-premise and Cloud InspeXtor instances occurs continuous
   
 - **Send to Cloud through MQTT**:
   - Two processes: Structure and High priority data sender, and Low priority data sender.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/INX_DataSync.png)
 
 ### 4. Sending Control Messages from Cloud to On-premise:
 
@@ -67,6 +77,8 @@ Communication between On-premise and Cloud InspeXtor instances occurs continuous
   - Sends packet to PHP processor `bgprocs/processCloudRequest.php`.
   - Returns result data to On-premise through AWS topic `inx/instance/return`.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/INX_CloudToOnprem.png)
+
 ### 5. Sending Control Messages from Mobile Application to On-premise:
 
 - **Cloud Process**:
@@ -78,3 +90,5 @@ Communication between On-premise and Cloud InspeXtor instances occurs continuous
   - Accepts packet from AWS IoT Core with topic `inx/<Contract ID of On-Premise>/action`.
   - Sends packet to PHP processor `bgprocs/processCloudRequest.php`.
   - Returns result data to On-premise through AWS topic `inx/instance/return`.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/INX_MobileToOnprem.png)
