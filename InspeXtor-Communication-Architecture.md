@@ -333,7 +333,7 @@ Users can manipulate devices, schedule manipulations, other system settings, and
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/INX_MobileToOnprem.png)
 
-## Conclusion: InspeXtor Communication Architecture
+## Conclusion
 
 InspeXtor operates through two distinct components: On-premise and Cloud.
 
