@@ -227,6 +227,20 @@ The database sender consists of two different and independent processes to send 
 ##### a. Structure and High Priority Data Sender
 
 - **On-premise**:
+
+    - **JSON structure**:
+        ```json
+        {
+            "c":"Sync",
+            "a":"setQueryFile",
+            "cid": <Contract ID>,
+            "iid": <instance ID>,
+            "ips": <Instance Password>,
+            "content": <zip file content>,
+            "fn": <zipfile_name>,
+            "ta": "send_sync_query_high"
+        }
+
   - Screens: `proc-db-hp-sender` (Script: `DBSyncHPQueriesSender.sh`)
   - Python Scripts: `inx_aws_iot/sync_high_sender.py`, `inx_aws_iot/publishdbfile.py`
   - Sends zipped structure queries and high-priority data files to the cloud.
@@ -239,6 +253,20 @@ The database sender consists of two different and independent processes to send 
 ##### b. Low Priority Data Sender
 
 - **On-premise**:
+
+    - **JSON structure**:
+        ```json
+        {
+            "c":"Sync",
+            "a":"setQueryFile",
+            "cid": <Contract ID>,
+            "iid": <instance ID>,
+            "ips": <Instance Password>,
+            "content": <zip file content>,
+            "fn": <zipfile_name>,
+            "ta": "send_sync_query_low"
+        }
+
   - Screens: `proc-db-lp-sender` (Script: `DBSyncLPQueriesSender.sh`)
   - Python Scripts: `inx_aws_iot/sync_low_sender.py`, `inx_aws_iot/publishdbfile.py`
   - Sends zipped structure queries and high-priority data files to the cloud.
@@ -252,28 +280,55 @@ The database sender consists of two different and independent processes to send 
 
 ## 4. Sending Control Messages from Cloud to On-premise:
 
-- **Cloud Process**:
-  - Commands and manipulations from UI are sent to Cloud backend.
-  - Cloud prepares packet with corresponding Contract ID and sends it to Python processor.
-  - Python connects to AWS IoT Core through MQTT protocol and publishes to AWS topic `inx/<Contract ID of On-Premise>/action`.
+Users can manipulate devices, schedule manipulations, other system settings, and send commands from the Cloud UI to the On-premise in InspeXtor.
 
-- **On-premise Process**:
-  - Accepts packet from AWS IoT Core with topic `inx/<Contract ID of On-Premise>/action`.
-  - Sends packet to PHP processor `bgprocs/processCloudRequest.php`.
-  - Returns result data to On-premise through AWS topic `inx/instance/return`.
+### On Cloud
+
+- Send commands and device and schedule manipulations from UI to Cloud backend.
+- Cloud prepares a packet with the corresponding Contract ID.
+- The packet is sent from the PHP process to the Python processor `InstanceController.php` (Function: `InstanceController::send_packet_to_python()`).
+- The Python web socket `127.0.0.1:9999` accepts and processes the packet as threaded (Script: `inx_aws_iot/inx_socket.py`).
+- Python connects to the AWS IoT Core through MQTT protocol and sends a publish to the AWS topic `inx/<Contract ID of On-Premise>/action` (if the connection fails, it retries 3 times and returns status success or failed) - (Scripts: `inx_aws_iot/inx_socket.py` and `inx_aws_iot/publish.py`).
+
+### In On-premise
+
+- Accepts packets from AWS IoT Core with the topic `inx/<Contract ID of On-Premise>/action` (Script: `inx_aws_iot/pahosub.py`).
+- Sends the packet to the PHP processor `bgprocs/processCloudRequest.php` in `inx_aws_iot/pahosub.py` (Function: `send_pkt_to_php()`).
+- After processing the result data with database changes if exists, returns to On-premise through the AWS topic `inx/instance/return`.
+
+### In Cloud InspeXtor
+
+- Processes received packets from the topic `inx/instance/return`.
+- Sends the packet to the PHP processor `bgprocs/processInstanceReturn.php`.
+- Runs SQL queries in the cloud if they exist.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/INX_CloudToOnprem.png)
 
 ## 5. Sending Control Messages from Mobile Application to On-premise:
 
-- **Cloud Process**:
-  - Commands and manipulations from Mobile Application are sent to Cloud backend.
-  - Cloud prepares packet with corresponding Contract ID and sends it to Python processor.
-  - Python connects to AWS IoT Core through MQTT protocol and publishes to AWS topic `inx/<Contract ID of On-Premise>/action`.
+Users can manipulate devices, schedule manipulations, other system settings, and send commands from the Mobile Application to On-premise in InspeXtor. The mobile app connects directly to Cloud InspeXtor.
 
-- **On-premise Process**:
-  - Accepts packet from AWS IoT Core with topic `inx/<Contract ID of On-Premise>/action`.
-  - Sends packet to PHP processor `bgprocs/processCloudRequest.php`.
-  - Returns result data to On-premise through AWS topic `inx/instance/return`.
+### On Cloud
+
+- Send commands and device and schedule manipulations from the Mobile Application to the Cloud backend.
+- Cloud prepares a packet with the corresponding Contract ID.
+- The packet is sent from the PHP process to the Python processor.
+  - Source: `InstanceController.php` -> `InstanceController::send_packet_to_python()`.
+- Sent to a Python web socket `127.0.0.1:9999`.
+  - The Python web socket `127.0.0.1:9999` accepts and processes the packet as threaded (`inx_aws_iot/inx_socket.py`).
+- Python connects to the AWS IoT Core through the MQTT protocol and sends a publish to the AWS topic `inx/<Contract ID of On-Premise>/action`.
+  - If the connection fails, it retries 3 times and returns the status (success or failed) (`inx_aws_iot/inx_socket.py` and `inx_aws_iot/publish.py`).
+
+### In On-premise
+
+- Accepts the packet from AWS IoT Core with the topic `inx/<Contract ID of On-Premise>/action` (`inx_aws_iot/pahosub.py`).
+- Sends the packet to the PHP processor `bgprocs/processCloudRequest.php` in `inx_aws_iot/pahosub.py` (function: `send_pkt_to_php()`).
+- After processing the result data with database changes (if exists), returns to On-premise through the AWS topic `inx/instance/return`.
+
+### In Cloud InspeXtor
+
+- Processes the received packet from the topic `inx/instance/return`.
+- Sends the packet to the PHP processor `bgprocs/processInstanceReturn.php`.
+- Runs SQL queries in the cloud if they exist.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/INX_MobileToOnprem.png)
