@@ -1,5 +1,3 @@
-# InspeXtor Communication Architecture
-
 ## On-premise InspeXtor Instance:
 
 An **Instance** represents a singular unit within the InspeXtor system, whether it serves a residential or business setting. The On-premise instance orchestrates the connection of various Devices (e.g., Lights, Shades, RGBW) and Sensors (e.g., Motion sensor, Steinel, O3 sensor) within the client's location.
