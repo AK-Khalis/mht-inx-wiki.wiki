@@ -332,3 +332,30 @@ Users can manipulate devices, schedule manipulations, other system settings, and
 - Runs SQL queries in the cloud if they exist.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/INX_MobileToOnprem.png)
+
+## Conclusion: InspeXtor Communication Architecture
+
+InspeXtor operates through two distinct components: On-premise and Cloud.
+
+### On-premise InspeXtor Instance
+
+An On-premise InspeXtor instance is a unit of the system that resides at the client's location, connecting various devices and sensors.
+
+### Cloud InspeXtor Instance
+
+Each On-premise instance connects to a common cloud computer known as Cloud InspeXtor, responsible for managing instance subscriptions and expirations.
+
+### Communications Between On-premise and Cloud Instances
+
+Communication between On-premise and Cloud InspeXtor instances is vital for system functionality. This communication occurs through various channels, including:
+
+1. **Registering and Deregistering an On-premise Instance**
+2. **Ping to Cloud**
+3. **Database Synchronization from On-premise to Cloud**
+4. **Send Control Message from Cloud to On-premise**
+5. **Send Control Message from Mobile App to On-premise**
+
+Each communication type is designed to serve specific functionalities within the InspeXtor ecosystem, ensuring seamless operation and data synchronization between On-premise and Cloud instances.
+
+By effectively managing these communication channels, InspeXtor provides users with a reliable and responsive system for controlling devices, managing schedules, and maintaining system settings across different platforms and environments.
+
