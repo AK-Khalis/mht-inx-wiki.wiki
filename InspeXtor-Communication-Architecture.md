@@ -1,11 +1,5 @@
 # InspeXtor Communication Architecture
 
-<style>
-.bg-white {
-   background-color: #FFFFFF !important;
-}
-</style>
-
 ## On-premise InspeXtor Instance:
 
 An **Instance** represents a singular unit within the InspeXtor system, whether it serves a residential or business setting. The On-premise instance orchestrates the connection of various Devices (e.g., Lights, Shades, RGBW) and Sensors (e.g., Motion sensor, Steinel, O3 sensor) within the client's location.
@@ -16,7 +10,7 @@ An **Instance** represents a singular unit within the InspeXtor system, whether 
 
 Each On-premise instance is linked with a common cloud computing infrastructure referred to as **Cloud InspeXtor**. This cloud instance manages subscriptions and expiration for On-premise instances.
 
-<img src="https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/cloud_onpremise.png" class="bg-white">
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/comm-arch/cloud_onpremise.png)
 
 ## Communications between On-premise and Cloud InspeXtor Instances:
 
