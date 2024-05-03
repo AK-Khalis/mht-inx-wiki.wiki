@@ -1,5 +1,3 @@
-# Custom Control Setup
-
 InspeXtor offers the capability to set custom user controls, allowing users to specify targets within selected clusters for specific users. This feature ensures protection and control of clusters by designated users.
 
 # How to Define New Control Setting
