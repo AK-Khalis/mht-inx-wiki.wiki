@@ -15,14 +15,8 @@ To create a new setting, follow these steps:
 7. Once setup is complete, click "Save Setting" to save the settings.
 8. Saved control settings will be listed in tabular form for further modification or deletion.
 
-## Additional Explanations
-
-- **Scene Customization**: Each custom control setting includes three customizable scenes. Follow the steps outlined below to customize scenes.
-- **Default Policy Settings**: Users can set default current policy settings using scene buttons. This feature allows for the application of time-based policies.
-- **Deletion of Settings**: Custom control settings can be deleted by clicking the delete (trash) icon on the list.
-
 # How to Customize Scenes
-
+- **Scene Customization**: Each custom control setting includes three customizable scenes. Follow the steps outlined below to customize scenes.
 Within a single custom control setting, three different customizable scenes are available. Follow these steps to customize scenes:
 
 1. Click on the desired scene to customize.
@@ -34,11 +28,24 @@ Within a single custom control setting, three different customizable scenes are 
 
 # How to Set Default Current Policy Setting with Scene Button
 
+- **Default Policy Settings**: Users can set default current policy settings using scene buttons. This feature allows for the application of time-based policies.
 The set default scene feature allows users to set current time policy settings:
 
 - Toggle on Light, Shade, or both to apply default settings.
 - If toggling Light, it will change Dim and Color Temperature if policy terms are available; otherwise, an error message will prompt to create a policy.
 - If toggling Shade, it will change the shade if shade policy is available; otherwise, an error message will prompt to create a policy.
+
+# Deleting a Custom Control Setting
+
+To delete a custom control setting in InspeXtor, follow these simple steps:
+
+1. **Locate the Setting**: Navigate to the list of custom control settings where you wish to delete a setting.
+2. **Click the Delete Icon**: Identify the setting you want to remove, and click on the delete (trash) icon associated with it.
+3. **Confirm Deletion**: Upon clicking the delete icon, a confirmation pop-up will appear.
+4. **Click OK**: To proceed with the deletion, click the "OK" button in the confirmation pop-up.
+
+By following these steps, you can safely delete unwanted custom control settings from your InspeXtor configuration.
+
 
 # How to Use Desired Custom Control by User
 
