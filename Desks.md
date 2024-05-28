@@ -140,8 +140,6 @@ Regular users can only view desks and their status.
 
 ## 2.5 How to View Desks Status?
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk4.png)
-
 - Click on the desk marker it will show desk status on left side.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/nd05.png)
