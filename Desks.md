@@ -78,7 +78,7 @@ Users can view desks on the selected floor.
 Admin users can create, modify, delete, and view desk status details.
 Regular users can only view desks and their status.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/floor_desks.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/nd01.png)
 
 ## 2.1 How to Add a Desk to the Floor
 
@@ -97,14 +97,14 @@ Regular users can only view desks and their status.
 
 5. Click "Save" to add the new desk and display a marker representing the desk on the floor.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk1_3.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/nd02.png)
 
 ## 2.2 How to modify Desk Info
 
 1. Admin users can click on the desired desk marker on the floor.
 2. Click on the "Edit" button in the popover.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk2.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/nd04.png)
 
 3. A modal window will appear.
 4. Make the necessary changes.
@@ -126,7 +126,7 @@ Regular users can only view desks and their status.
 
 1. Click on the "Edit" button on the desk marker's popover.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk3.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/nd04.png)
 
 2. A modal window will appear.
 
@@ -142,13 +142,13 @@ Regular users can only view desks and their status.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk4.png)
 
-- Click on the "View" button on the desk's popover to show the desks' status in a modal window.
+- Click on the desk marker it will show desk status on left side.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk4_1.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/nd05.png)
 
 - Users without admin roles can view desk status by clicking on the desk's marker.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk4_2.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/nd06.png)
 
 # 3. Unassigned Desk Management
 
@@ -199,9 +199,12 @@ The system detects all available desk nodes on the instance, allowing admin user
 
 # 5. Summary View of Floor
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk6.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/nd07.png)
 
 - An additional feature, the "Summary View," is available to display the entire floor status.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/nd08.png)
+
 - Occupancy is represented as "Occupied Desk Count / Total Desk Count."
 - Other metrics show the latest average values of desks on the floor, providing a comprehensive overview of the floor's status.
 
