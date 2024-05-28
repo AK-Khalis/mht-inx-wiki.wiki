@@ -188,7 +188,7 @@ The system detects all available desk nodes on the instance, allowing admin user
 
 # 4. Desk Marker Colors and Occupancy Status
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/desk5.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/desk/nd09.png)
 
 - Grey: Desk is inactive or not responding.
 - Green: Desk is active and vacant.
