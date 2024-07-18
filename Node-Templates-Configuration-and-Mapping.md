@@ -180,4 +180,33 @@ The Apply Node Template Log feature provides a comprehensive record of template 
    - Super Admins can download log files for each node by following the steps illustrated in the provided image.
    ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/log5.png)
 
+# Apply Node Template Log Version 2
+
+## Overview
+The **Apply Node Template Log** feature provides a comprehensive record of template application events for nodes within the system. This feature is designed to allow Super Admins to monitor and manage the templates applied to individual nodes, ensuring that the process is transparent and any issues can be quickly identified and addressed.
+
+## Key Features
+- **Comprehensive Logging**: Every event of template application to nodes is recorded in the log.
+- **Last 100 Lines Access**: Super Admins can access the last 100 lines of the log file directly for quick insights.
+- **Tracking Changes**: The log files are crucial for tracking changes, diagnosing issues, and ensuring transparency in template applications.
+
+## Log Entry Details
+
+### Log Content:
+- **Visibility**: Super Admins have the privilege to view log entries for all nodes in the system.
+- **Map ID Information**: Each log entry includes information on the map ID of the applied template.
+- **Template Parameters**: Each mapping has an expanded view that includes details of the template parameters applied to the node.
+- **Timestamp**: The log specifies the timestamp of when the template was applied.
+- **Success or Failure**: The log clearly indicates whether the template application succeeded or failed.
+- **Error Details**: If the template application fails, users can identify which parameters failed.
+- **Retry Mechanism**: Users can retry applying the template to a node, selected nodes, or all failed nodes. This helps to reapply templates only to the nodes where the application previously failed, rather than to all nodes.
+
+## Usage
+Super Admins can utilize the **Apply Node Template Log** feature to:
+- **Monitor Template Applications**: Keep track of which templates are applied to which nodes.
+- **Diagnose Issues**: Quickly identify and diagnose issues with template applications.
+- **Ensure Transparency**: Maintain a clear record of all template applications for auditing purposes.
+- **Retry Failures**: Efficiently retry failed template applications, ensuring that all nodes receive the necessary updates without redundant applications.
+
+By leveraging these capabilities, Super Admins can effectively manage and troubleshoot template applications within their systems.
 
