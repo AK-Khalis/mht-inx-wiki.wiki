@@ -194,12 +194,33 @@ The **Apply Node Template Log** feature provides a comprehensive record of templ
 
 ### Log Content:
 - **Visibility**: Super Admins have the privilege to view log entries for all nodes in the system.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/logv201.png)
+
 - **Map ID Information**: Each log entry includes information on the map ID of the applied template.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/logv201.png)
+
 - **Template Parameters**: Each mapping has an expanded view that includes details of the template parameters applied to the node.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/logv202.png)
+
 - **Timestamp**: The log specifies the timestamp of when the template was applied.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/logv203.png)
+
 - **Success or Failure**: The log clearly indicates whether the template application succeeded or failed.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/logv204.png)
+
 - **Error Details**: If the template application fails, users can identify which parameters failed.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/logv205.png)
+
 - **Retry Mechanism**: Users can retry applying the template to a node, selected nodes, or all failed nodes. This helps to reapply templates only to the nodes where the application previously failed, rather than to all nodes.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/logv206.png)
+
 
 ## Usage
 Super Admins can utilize the **Apply Node Template Log** feature to:
@@ -209,4 +230,12 @@ Super Admins can utilize the **Apply Node Template Log** feature to:
 - **Retry Failures**: Efficiently retry failed template applications, ensuring that all nodes receive the necessary updates without redundant applications.
 
 By leveraging these capabilities, Super Admins can effectively manage and troubleshoot template applications within their systems.
+
+###The flow diagram below illustrates the apply config to node process.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/config-template/ApplyNodeTemplateCycle.png)
+
+## Conclusion
+
+In summary, the node configuration templates and mapping functionalities provide a robust framework for managing node properties efficiently. Admin users can create and modify templates for both regular nodes and Supernodes, ensuring that nodes are configured with the necessary properties consistently. The comprehensive logging and retry mechanisms enhance the system's reliability, allowing Super Admins to monitor template applications, diagnose issues, and maintain transparency.
 
