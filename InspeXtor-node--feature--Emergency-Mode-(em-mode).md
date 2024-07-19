@@ -34,7 +34,7 @@ Emergency Stay Alive Percentage is used to determine the frequency at which the 
 **Stay Alive Send Frequency Calculation:**
 
 ```
-Stay Alive Send Frequency = (Emergency Mode Waiting Time X Emergency Stay Alive Percentage) / 100
+**Stay Alive Send Frequency** = (**Emergency Mode Waiting Time** X **Emergency Stay Alive Percentage**) / **100**
 ```
 
 
