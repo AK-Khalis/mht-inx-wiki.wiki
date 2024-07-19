@@ -27,22 +27,37 @@ The timeout can be refreshed directly by writing a new value to `em_time`. Or it
 PUT event "stay_alive" "em_cluster"
 ```
 
-## Note
+## How to Configure Emergency Mode Waiting Time and Emergency Stay Alive Percentage Value?
 
-Before sending the stay alive event, make sure the following parameters are configured:
-1. `Battery module` enabled.
+Emergency Stay Alive Percentage is used to determine the frequency at which the system sends stay alive commands to nodes.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/emmode/em01.png)
+**Stay Alive Send Frequency Calculation:**
 
-2. `CONFIG ENABLED` in Emergency Battery Up → Setup.
-3. `TEST MODE IS OFF` in Emergency Battery Up → Setup.
+```
+Stay Alive Send Frequency = (Emergency Mode Waiting Time X Emergency Stay Alive Percentage) / 100
+```
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/emmode/em02.png)
 
-If note set click `Save All` button to set it
+Super Admins can configure the default Emergency Mode Waiting Time and Emergency Stay Alive Percentage values globally.
+
+### Steps to Configure
+
+1. Navigate to the **Inspextor Settings** page by selecting **Configuration → Inspextor Settings** from the side menu.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/emmode/em03.png)
+
+2. **Set Default Emergency Time Value**:
+   - Enter the desired value in the **Default Emergency Time** field.
+   - Click the **Save** button to apply the changes.
+
+3. **Set Emergency Stay Alive Percentage Value**:
+   - Enter the desired percentage in the **Emergency Stay Alive Percentage** field.
+   - Click the **Save** button to apply the changes.
+
+By configuring these settings, Super Admins can ensure that stay alive commands are sent at appropriate intervals to maintain node functionality during emergency mode.
+
 
 # Conclusion
 
 Emergency mode (`em_mode`) is an essential feature for ensuring that nodes maintain 100% dimming in the event of communication loss with `inx`. By utilizing the console and CoAP commands, administrators can manage the emergency mode and its associated timeout counter (`em_time`). The stay alive event mechanism allows for efficient refreshing of the timeout without repeatedly writing to EEPROM. 
 
-Before sending the stay alive event, it is crucial to ensure that the battery module is enabled, CONFIG is enabled in the Emergency Battery Up → Setup, and TEST MODE is OFF in the Emergency Battery Up → Setup. These steps help maintain proper functionality and ensure the node remains in normal operation unless a true emergency condition arises.
