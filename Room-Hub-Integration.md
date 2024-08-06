@@ -29,7 +29,20 @@ This will require having access to RoomHub Control Hub and login access to that 
 In RoomHub Server, Go to the Docs page on the Room Hub and download the RoomControl.js macro.
 
 ## Install macro on the RoomHub Control hub
-Locate the device and tap 'Install Macro'
-In the local web interface of the Control Hub, Log in, launch the macro Editor and upload the macro.
+* Locate the device and tap 'Install Macro'
+* In the local web interface of the Control Hub, Log in, launch the macro Editor and upload the macro.
 
 ## Configure the Device
+* Note the serial number of the video device (similar to FDO224416LQ).
+* Open the config page on the Room Hub admin page
+* Add a room
+* Enter the device serial number and the appropriate smart building resources. Save the configuration
+
+## Enable the Macro
+* Enable the macro on the device. It will now install the appropriate UI extensions (Lights, Shades, Report Issue).
+* Verify that the UI extensions appear, and use them to control lights and shades in the room
+
+## Testing and Troubleshooting
+* If you don't have physical access to the room, use the preview tool in the UI extensions editor (requires local access) and tap the buttons to ensure the smart integrations respond as expected.
+* If nothing happens when you press the UI buttons, check the Log view on the Room Hub admin page. It will show any errors in incoming and outgoing HTTP requests, as well as descriptions. Ensure everything is configured correctly.
+
