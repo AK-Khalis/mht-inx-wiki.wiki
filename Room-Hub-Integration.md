@@ -23,7 +23,7 @@ In Inspextor, under Management, click on API User menu. Add a new API user and r
 
 # Configure RoomHub Admin to work with the Control Hub, Tablet device and Inspextor Lights and shades
 
-This will require having access to RoomHub Control Hub and login access to that device from Cisco.
+This will require having access to Control Hub login.
 
 ## Download and Install Macro
 In RoomHub Admin, Go to the Docs page on the Room Hub and download the RoomControl.js macro by clicking on 'Macro: Room Controller' Link.
@@ -52,7 +52,7 @@ Don't enable the macro yet.
 * Enter the device serial number and the appropriate smart building resources. Save the configuration.
 
 ## Enable the Macro on Control Hub
-* Enable the macro on the device. It will now install the appropriate UI extensions (Lights, Shades, Report Issue).
+* Enable the macro on the device. This is done by toggling the button against the macro. It will now install the appropriate UI extensions (Lights, Shades, Report Issue).
 * Verify that the UI extensions appear, and use them to control lights and shades in the room
 
 ## Testing and Troubleshooting
