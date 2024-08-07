@@ -9,7 +9,7 @@ This will install and start the cisco room-hub server product in the inspextor m
 
 # Open Roomhub Server
 RoomHub Server is automatically installed and started on port 8080 of the inspextor machine. You can access it by substituting port as follows.
-If inspextor is accessed via http://<ip or hostname>/inxs, then roomhub server can be accessed via **http://<ip or hostname>:8080/**
+If inspextor is accessed via http://localhost/inxs, then roomhub server can be accessed via **http://localhost:8080/**
 
 ![image](https://github.com/user-attachments/assets/02ee7f09-e2b2-45ee-8280-f5a42b27997f)
 
