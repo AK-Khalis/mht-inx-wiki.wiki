@@ -39,9 +39,9 @@ This will download the controller js file into your downloads folder. Locate it 
 ![MacroUpload](https://github.com/user-attachments/assets/39febb0d-886b-4966-8c19-f50bc511000d)
 
 * In the uploaded macro file, change the domain to URL of Room Hub Admin, for ex http://localhost:8080/
-* Change the password to 'macro'. Please see image below:
+* Change the password to 'macro'. Please see example image below:
 
-![MacroEdit](https://github.com/user-attachments/assets/2d3d970f-c2ce-4cab-a77e-1a712a84183d)
+![MacroEditor](https://github.com/user-attachments/assets/48a87c75-e387-41ad-92c2-60984b0ef828)
 
 Don't enable the macro yet.
 
