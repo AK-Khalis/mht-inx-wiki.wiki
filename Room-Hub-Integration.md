@@ -32,7 +32,6 @@ This will download the controller js file into your downloads folder. Locate it 
 ![MacroDownload](https://github.com/user-attachments/assets/6d290e0d-3b46-4796-a998-06ed19f6df84)
 
 ## Install macro on the Control hub
-* Tap 'Install Macro'
 * In the local web interface of the Control Hub, Log in, launch the macro Editor.
 * Click import from file and upload the downloaded file from previous step.
 
