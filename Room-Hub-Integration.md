@@ -24,6 +24,9 @@ In Inspextor, under Management, click on API User menu. Add a new API user and r
 # Configure RoomHub Admin to work with the Control Hub, Tablet device and Inspextor Lights and shades
 
 This will require having access to Control Hub login.
+please refer to the githib for more details 
+https://github.com/cisco-ce/roomhub
+
 
 ## Download and Install Macro
 In RoomHub Admin, Go to the Docs page on the Room Hub and download the RoomControl.js macro by clicking on 'Macro: Room Controller' Link.
