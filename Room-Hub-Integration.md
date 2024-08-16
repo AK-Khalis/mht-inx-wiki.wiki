@@ -50,6 +50,8 @@ Don't enable the macro yet.
 ## Configure the Device in Room Hub Admin
 * Note the serial number of the video device (similar to FDO224416LQ) from Control Hub.
 * Open the config page on the Room Hub admin page.
+* Modify the config and change the URL for the Inx1 gateway as shown below:
+<Add Image Here>
 * Add a room.
 * Enter the device serial number and the appropriate smart building resources. Save the configuration.
 
