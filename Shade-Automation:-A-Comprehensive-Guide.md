@@ -38,7 +38,7 @@ The system uses smart algorithms to decide the optimal position for the shades b
 
 - **Temperature Optimization**: The shades may automatically lower if the room temperature exceeds a certain threshold, especially if the sun is shining directly into the room.
 
-
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/ShadeAutomationDiagram.png)
 
 ### Integration with Other Systems
 
