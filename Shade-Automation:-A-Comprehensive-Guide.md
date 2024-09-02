@@ -143,19 +143,19 @@ Shade automation can be part of a broader smart home or building management syst
 
 2. View all existing configuration settings.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e.png)
 
 3. Click on **Add shade automation mapping** to create a new configuration.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e.png)
 
 4. In the popup window, enter the settings name and select the target clusters.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/03.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/03e.png)
 
 5. Configure the sensors and other parameters as required.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/04.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/04e.png)
 
 6. Click **Save** to finalize the settings.
 
@@ -167,15 +167,15 @@ Shade automation can be part of a broader smart home or building management syst
 
 2. View all configuration settings.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e.png)
 
 3. Click the **Edit** icon next to the desired configuration.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/05.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/05e.png)
 
 4. Make the necessary changes in the popup window.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/06.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/06e.png)
 
 5. Click **Save** to update the configuration.
 
@@ -187,11 +187,11 @@ Shade automation can be part of a broader smart home or building management syst
 
 2. View the list of all configurations.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e.png)
 
 3. Click the **Delete** icon next to the configuration you wish to remove.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/07.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/07e.png)
 
 4. Confirm the deletion by clicking **OK** in the popup window.
 
