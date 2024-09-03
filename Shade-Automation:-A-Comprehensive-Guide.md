@@ -208,9 +208,15 @@ To access the Shade Automation Log:
 
 1. **Navigate to the Shade Automation Log**:
    - Go to **Shade Automation ⇒ Log** from the sidebar.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/log/01.png)
+
    - The log records will be displayed.
 
 2. **Understanding the Log Records**:
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/log/02.png)
+
    - The log provides a comprehensive record of shade automations that have occurred in the last 24 hours.
    - Users can identify which shade automation was triggered and in which cluster it occurred.
    - The log also includes columns that display the logging levels of sensors, providing a clear overview of sensor activities.
