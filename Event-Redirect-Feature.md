@@ -37,17 +37,37 @@ Defining an Event Redirection in InspeXtor is straightforward:
 
 1. **Navigate to Event Redirection**:
    - Go to **Events ⇒ Event Redirection** in the left sidebar.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/01.png)
+
    - A list of existing Event Redirection definitions will be displayed.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/02.png)
 
 2. **Add a New Event Redirection**:
    - Press the **Add New** button.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/03.png)
+
    - A modal will appear, allowing you to define a new event redirection.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/04.png)
+
    - Specify the **source** and the event to trigger the redirection.
    - Enable the actions that should occur when the event happens.
    - Specify the **target** if the action involves shades or light adjustments.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/05.png)
+
    - For shades, users can:
      - Set the shade position to a specific value.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/06.png)
+
      - Modify the shade position by a certain percentage from its current position.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/07.png)
+
    - Save the definition. It will now appear in the list of Event Redirections.
 
 # How to Edit an Event Redirection
@@ -56,12 +76,23 @@ To modify an existing Event Redirection:
 
 1. **Navigate to Event Redirection**:
    - Go to **Events ⇒ Event Redirection** in the left sidebar.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/01.png)
+
    - A list of existing Event Redirection definitions will be displayed.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/02.png)
 
 2. **Edit an Event Redirection**:
    - Press the **Edit** icon on the desired definition item.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/08.png)
+
    - A modal will appear with the current event redirection details.
    - Modify the necessary parameters.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/09.png)
+
    - Save the updated definition, which will then reflect in the list.
 
 ## How to Delete an Event Redirection
@@ -70,11 +101,22 @@ To delete an existing Event Redirection:
 
 1. **Navigate to Event Redirection**:
    - Go to **Events ⇒ Event Redirection** in the left sidebar.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/01.png)
+
    - A list of existing Event Redirection definitions will be displayed.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/02.png)
 
 2. **Delete an Event Redirection**:
    - Press the **Delete** icon on the desired definition item.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/10.png)
+
    - A confirmation modal will appear, asking for deletion confirmation.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/event-redirection/11.png)
+
    - Click the **Ok** button to delete the definition, which will then be removed from the list.
 
 # Conclusion
