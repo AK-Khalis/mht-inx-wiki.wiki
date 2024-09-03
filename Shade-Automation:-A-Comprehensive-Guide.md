@@ -198,6 +198,36 @@ Shade automation can be part of a broader smart home or building management syst
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/08.png)
 
 
+# Shade Automation Log
+
+The Shade Automation Log feature in InspeXtor provides users with a detailed view of the last 24 hours of shade automation activities. This feature is essential for users who need to monitor and analyze the automation events that have occurred, ensuring that the system is functioning as expected. The log offers insights into which shade automations were triggered, in which clusters they occurred, and the details of the actions taken.
+
+## Viewing the Shade Automation Log
+
+To access the Shade Automation Log:
+
+1. **Navigate to the Shade Automation Log**:
+   - Go to **Shade Automation ⇒ Log** from the sidebar.
+   - The log records will be displayed.
+
+2. **Understanding the Log Records**:
+   - The log provides a comprehensive record of shade automations that have occurred in the last 24 hours.
+   - Users can identify which shade automation was triggered and in which cluster it occurred.
+   - The log also includes columns that display the logging levels of sensors, providing a clear overview of sensor activities.
+   - The **Description** column details the actions taken during the automation process, allowing users to understand the specific changes made.
+
+## Filtering the Shade Automation Log
+
+To make it easier to find specific records, InspeXtor allows users to filter the log records:
+
+1. **Filtering by Automation Name**:
+   - Users can filter the log records by the name of the automation, helping them to quickly locate relevant entries.
+
+2. **Filtering by Cluster**:
+   - Additionally, users can filter the log by cluster, enabling them to focus on automation events within a specific area of interest.
+
 # Conclusion
 
 Shade automation offers a sophisticated and user-friendly solution to managing natural light, temperature, and privacy within any space. By leveraging advanced sensors, smart algorithms, and integration with other building systems, shade automation enhances both comfort and energy efficiency. Users can benefit from the convenience of automated control while still retaining the ability to manually adjust settings when needed. Proper configuration and management of the shade automation system ensure optimal performance, making it an essential component of modern smart homes and buildings.
+
+The Shade Automation Log is a valuable tool in InspeXtor, providing users with the ability to track and review the shade automation activities within their system. By offering detailed logs, filtering options, and clear descriptions of actions taken, InspeXtor ensures that users can maintain control over their automation processes, troubleshoot issues, and optimize system performance. Whether you are monitoring a single cluster or managing multiple clusters, the Shade Automation Log provides the insights you need to keep your system running smoothly.
