@@ -198,6 +198,40 @@ Shade automation can be part of a broader smart home or building management syst
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/08.png)
 
 
+
+# AI Feature in Shade Automation
+
+The **AI feature** in Shade Automation is designed to intelligently manage shade positions to maintain target light levels within clusters. This dynamic system adjusts shades based on real-time indoor and outdoor light measurements, along with the current shade positions, to provide an optimal lighting environment. By incorporating artificial intelligence, the system learns from past changes and refines its behavior, enhancing user comfort while maintaining energy efficiency.
+
+## How Does AI Feature Work?
+
+The AI feature operates by adjusting the shade positions to achieve the target light levels. The decision-making process is based on:
+- **Current indoor and outdoor light levels**
+- **Current shade position**
+- **Target light level in a specific cluster**
+
+This system is continually learning. Changes in shade automation are sent to the cloud anonymously, where the AI uses this data to improve its algorithms and decision-making processes over time.
+
+## How to Enable AI Features in Shade Automation?
+
+To enable the AI automation feature, follow these steps:
+
+1. Navigate to the **Setup** section under **Shade Automation**.
+2. Click the **Enable AI Automation** button located in the top-right corner.
+3. A confirmation modal will appear.
+4. Click the **Continue** button to enable the AI feature in Shade Automation.
+
+## How to Disable AI Features in Shade Automation?
+
+If you want to disable the AI automation feature:
+
+1. Navigate to the **Setup** section under **Shade Automation**.
+2. Click the **Enabled AI Automation** button located in the top-right corner.
+3. The system will disable the AI feature in Shade Automation.
+
+The AI feature in Shade Automation brings advanced light management capabilities, offering an efficient way to balance indoor light conditions while optimizing shade movement. With automatic learning from previous adjustments, this feature improves over time, providing an evolving and smarter solution. Users have the flexibility to easily enable or disable the feature depending on their preferences.
+
+
 # Shade Automation Log
 
 The Shade Automation Log feature in InspeXtor provides users with a detailed view of the last 24 hours of shade automation activities. This feature is essential for users who need to monitor and analyze the automation events that have occurred, ensuring that the system is functioning as expected. The log offers insights into which shade automations were triggered, in which clusters they occurred, and the details of the actions taken.
