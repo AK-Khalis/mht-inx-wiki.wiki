@@ -143,11 +143,11 @@ Shade automation can be part of a broader smart home or building management syst
 
 2. View all existing configuration settings.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e1.png)
 
 3. Click on **Add shade automation mapping** to create a new configuration.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e2.png)
 
 4. In the popup window, enter the settings name and select the target clusters.
 
@@ -167,11 +167,11 @@ Shade automation can be part of a broader smart home or building management syst
 
 2. View all configuration settings.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e1.png)
 
 3. Click the **Edit** icon next to the desired configuration.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/05e.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/05e1.png)
 
 4. Make the necessary changes in the popup window.
 
@@ -187,11 +187,11 @@ Shade automation can be part of a broader smart home or building management syst
 
 2. View the list of all configurations.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e1.png)
 
 3. Click the **Delete** icon next to the configuration you wish to remove.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/07e.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/07e1.png)
 
 4. Confirm the deletion by clicking **OK** in the popup window.
 
@@ -217,17 +217,36 @@ This system is continually learning. Changes in shade automation are sent to the
 To enable the AI automation feature, follow these steps:
 
 1. Navigate to the **Setup** section under **Shade Automation**.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/01.png)
+
 2. Click the **Enable AI Automation** button located in the top-right corner.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/sai02.png)
+
 3. A confirmation modal will appear.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/sai04.png)
+
 4. Click the **Continue** button to enable the AI feature in Shade Automation.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/02e1.png)
 
 ## How to Disable AI Features in Shade Automation?
 
 If you want to disable the AI automation feature:
 
 1. Navigate to the **Setup** section under **Shade Automation**.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/01.png)
+
 2. Click the **Enabled AI Automation** button located in the top-right corner.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/sai03.png)
+
 3. The system will disable the AI feature in Shade Automation.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-automation/configure/sai01.png)
 
 The AI feature in Shade Automation brings advanced light management capabilities, offering an efficient way to balance indoor light conditions while optimizing shade movement. With automatic learning from previous adjustments, this feature improves over time, providing an evolving and smarter solution. Users have the flexibility to easily enable or disable the feature depending on their preferences.
 
