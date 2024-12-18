@@ -11,7 +11,7 @@ This section explains how super admins or admins can enable the Environmental Se
 ### Steps
 1. Access the InspeXtor interface.
 2. Navigate to **Management** in the side menu and click **Instant Setup**.
-3. Open the Instance Module Setup page.
+3. Open the Instant Module Setup page.
 4. Enable the **Environmental Sensor** module.
 5. A new side menu for Environmental Sensor will appear.
 
