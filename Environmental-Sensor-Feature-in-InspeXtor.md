@@ -343,8 +343,17 @@ Filtered zone status
 
 #### Sensor Marker Colors
 - **Green**: Active sensor.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/env-sensor/34-sensor-color-g.png)
+
 - **Gray**: Inactive sensor (no status received for a specific duration).
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/env-sensor/35-sensor-color-in.png)
+
 - **Red**: Faulty sensor.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/env-sensor/36-sensor-color-r.png)
+
 
 #### Zone Colors
 - **Gray**: Inactive or no readings.
