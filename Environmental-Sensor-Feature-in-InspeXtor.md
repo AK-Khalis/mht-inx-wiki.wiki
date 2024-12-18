@@ -362,5 +362,7 @@ Filtered zone status
 - **Orange**: Unhealthy zone.
 - **Red**: Dangerous zone.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/env-sensor/63-zone-colors.png)
+
 ### Conclusion
 Real-time status visualization ensures users can respond promptly to changing environmental conditions.
