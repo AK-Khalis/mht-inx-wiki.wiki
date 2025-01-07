@@ -63,11 +63,11 @@ This document provides a comprehensive guide on how to use the Shade Pull Schedu
 
    - Click the `Eye` icon in the listing to view the status of each shade:
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-pull-schedule/11.png)
+     - **Fetching**: The system is searching for the shades.
+     - **Active**: The shade was found and is responsive.
+     - **Inactive/No Response**: The shade is either inactive or not connected to the instance.
 
-     **Fetching**: The system is searching for the shades.
-     **Active**: The shade was found and is responsive.
-     **Inactive/No Response**: The shade is either inactive or not connected to the instance.
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/shade-pull-schedule/11.png)
 
 ---
 
