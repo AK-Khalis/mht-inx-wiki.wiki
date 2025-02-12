@@ -27,6 +27,10 @@ Event Redirect supports a variety of actions that can be triggered when an event
 5. **Light - Dim Level**:
    - Automatically adjust the dim level of lights based on the event.
 
+6. **Power Saving**:
+   - Automatically ON or OFF selected Node's port power as per configuration based on the event.
+
+
 ## Automatic Actions
 
 InspeXtor facilitates the automatic execution of these actions on the specified targets whenever an event occurs at the source. This automation ensures that the system can respond quickly and appropriately to changes, maintaining operational efficiency.
@@ -67,6 +71,12 @@ Defining an Event Redirection in InspeXtor is straightforward:
      - Modify the shade position by a certain percentage from its current position.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/07.png)
+
+   - For Power Saving:
+     - Power saving module must be enabled.
+     - Select target nodes for apply power saving.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/07_add.png)
 
    - Save the definition. It will now appear in the list of Event Redirections.
 
