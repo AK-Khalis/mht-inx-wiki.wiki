@@ -221,7 +221,6 @@ Defining an Event Redirection in InspeXtor is straightforward:
    - Specify the **source** and the event to trigger the redirection.
    - Enable the actions that should occur when the event happens.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/07.png)
 
    - For Power Saving:
      - Power saving module must be enabled.
