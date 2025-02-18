@@ -162,3 +162,80 @@ To remove a Power Saving Mode configuration:
 # Conclusion
 By following these steps, users can effectively manage Cisco Network Switches within InspeXtor and optimize energy efficiency through Power Saving Mode. These features help streamline network administration and enhance operational efficiency.
 
+
+# Overview of Event Redirect
+
+In the context of InspeXtor, the **source** refers to the node or cluster where the event occurs, while the **target** refers to the clusters where changes are applied as a result of the event. Event Redirection enables automated actions to be executed based on these events, ensuring a swift and automated response.
+
+## Redirect Actions
+
+Event Redirect supports a variety of actions that can be triggered when an event occurs:
+
+1. **Webhook URL**:
+   - A packet containing details of the event is sent to a specified URL.
+   - Example: `https://webhook.site/abe11090-72ee-4594-b8bf-7ccabab1f8a0`
+
+2. **Email Notification**:
+   - An email is sent to a specified address with a description of the event.
+
+3. **SMS Notification**:
+   - A text message is sent to a specified mobile number with a description of the event.
+
+4. **Shades**:
+   - Adjust the position of shades to a specific value.
+   - Modify the position of shades by a percentage up or down from their current position.
+
+5. **Light - Dim Level**:
+   - Automatically adjust the dim level of lights based on the event.
+
+6. **Power Saving**:
+   - Automatically ON or OFF selected Node's port power as per configuration based on the event.
+
+
+## Automatic Actions
+
+InspeXtor facilitates the automatic execution of these actions on the specified targets whenever an event occurs at the source. This automation ensures that the system can respond quickly and appropriately to changes, maintaining operational efficiency.
+
+# How to Define an Event Redirection
+
+Defining an Event Redirection in InspeXtor is straightforward:
+
+1. **Navigate to Event Redirection**:
+   - Go to **Events ⇒ Event Redirection** in the left sidebar.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/01.png)
+
+   - A list of existing Event Redirection definitions will be displayed.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/02.png)
+
+2. **Add a New Event Redirection**:
+   - Press the **Add New** button.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/03.png)
+
+   - A modal will appear, allowing you to define a new event redirection.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/04.png)
+
+   - Specify the **source** and the event to trigger the redirection.
+   - Enable the actions that should occur when the event happens.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/07.png)
+
+   - For Power Saving:
+     - Power saving module must be enabled.
+     - Select target nodes for apply power saving.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/07_add.png)
+
+   - Save the definition. It will now appear in the list of Event Redirections.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/02.png)
+
+
+# Conclusion
+
+The Event Redirect feature in InspeXtor provides a versatile and automated approach to managing cluster configurations in response to various system events. By allowing users to define specific actions that automatically trigger when events occur, InspeXtor enhances operational efficiency and minimizes the need for manual intervention. Whether it’s adjusting shades, sending notifications, or updating light dim levels, Event Redirect ensures that your system is responsive and adaptable to changing conditions.
+
+
