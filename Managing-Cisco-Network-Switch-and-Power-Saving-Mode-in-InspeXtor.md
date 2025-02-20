@@ -92,6 +92,8 @@ To remove a switch from InspeXtor:
 # Manage Power Saving Mode
 Power Saving Mode in InspeXtor is an advanced feature that helps in managing energy consumption efficiently. It enables automatic switching on or off of network components based on predefined schedules.
 
+In power-saving mode, all node ports will be powered off only if the node does not have a switch or sensor.
+
 ## How to Configure Power Saving Mode?
 To set up Power Saving Mode:
 1. Navigate to **Setup** under **Power Saving Mode** in the left sidebar.
