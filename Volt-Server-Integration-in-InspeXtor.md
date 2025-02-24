@@ -189,4 +189,4 @@ This guide will walk you through the following:
 # Conclusion
 The **Volt Server integration** in InspeXtor allows users to monitor power transmission effectively, diagnose issues, and ensure efficient energy distribution. By utilizing the provided monitoring features, users can maintain system stability and quickly respond to power-related issues. 
 
-With **real-time insights** into transmitter, channel, and receiver performance, InspeXtor simplifies Volt Server management and enhances **power efficiency**. 🚀
+With **real-time insights** into transmitter, channel, and receiver performance, InspeXtor simplifies Volt Server management and enhances **power efficiency**.
