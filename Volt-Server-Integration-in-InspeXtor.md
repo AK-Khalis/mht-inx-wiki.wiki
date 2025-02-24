@@ -105,14 +105,14 @@ This guide will walk you through the following:
 
 4. Observe the **channel colors**:
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/volt-server/11.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/volt-server/12.png)
 
    - **Green**: Active, no errors.
    - **Red**: Active, but errors detected.
    - **Gray**: Disabled channel.
 5. View power details including:
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/volt-server/12.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/volt-server/11.png)
 
    - Individual **Channel Power**
    - **Receiver Power**
