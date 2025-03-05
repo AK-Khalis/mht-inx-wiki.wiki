@@ -65,27 +65,27 @@ Defining an Event Redirection in InspeXtor is straightforward:
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er02.png)
 
 ## Event Time
-     1. Any Time
+1. Any Time
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er03.png)
 
-     2. Specific date
+2. Specific date
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er04.png)
 
-     3. Specific date range
+3. Specific date range
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er05.png)
 
-     4. Exclude time
+4. Exclude time
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er06.png)
 
-     5. Days of week
+5. Days of week
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er07.png)
 
-     6. Dusk To Dawn
+6. Dusk To Dawn
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er08.png)
 
