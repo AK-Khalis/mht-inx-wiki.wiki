@@ -128,7 +128,7 @@ To modify an existing Event Redirection:
    - A modal will appear with the current event redirection details.
    - Modify the necessary parameters.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/09.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er02.png)
 
    - Save the updated definition, which will then reflect in the list.
 
