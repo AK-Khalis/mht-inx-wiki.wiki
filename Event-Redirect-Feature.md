@@ -64,7 +64,7 @@ Defining an Event Redirection in InspeXtor is straightforward:
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er02.png)
 
-   - Event Time
+## Event Time
      1. Any Time
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er03.png)
