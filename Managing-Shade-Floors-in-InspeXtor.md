@@ -50,6 +50,7 @@ Users can also edit or delete floor details.
 ---
 
 # Managing Shades in a Floor
+## Add Shade to Floor
 1. Click on the floor where you want to add a shade.
 2. A popup window will appear.
 3. Click the **Add Shade** button.
@@ -57,6 +58,19 @@ Users can also edit or delete floor details.
 5. Select a shade from the dropdown to add it to the floor.
 6. Click the **Save** button to confirm.
 7. The newly added shade will appear on the floor.
+
+## Move Shade to new location
+1. Click and drag Shade
+2. Will show popup to confirm shade to new location
+
+## Lock Shade
+1. Click Lock Shades Button
+2. After lock shades user can't move shades
+3. Lock Shade Button disappeared and Unlock Shades button will displayed
+
+## Unlock Shade
+1. Click Unlock Shades Button
+2. Unlock Shade Button disappeared and Lock Shades button will displayed
 
 ---
 
