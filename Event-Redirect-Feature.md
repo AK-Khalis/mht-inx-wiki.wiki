@@ -55,13 +55,40 @@ Defining an Event Redirection in InspeXtor is straightforward:
 
    - A modal will appear, allowing you to define a new event redirection.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/04.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er01.png)
 
    - Specify the **source** and the event to trigger the redirection.
    - Enable the actions that should occur when the event happens.
+   - Specify **Event Time**.
    - Specify the **target** if the action involves shades or light adjustments.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/05.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er02.png)
+
+   - Event Time
+     1. Any Time
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er03.png)
+
+     2. Specific date
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er04.png)
+
+     3. Specific date range
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er05.png)
+
+     4. Exclude time
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er06.png)
+
+     5. Days of week
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er07.png)
+
+     6. Dusk To Dawn
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/event-redirection/er08.png)
+
 
    - For shades, users can:
      - Set the shade position to a specific value.
