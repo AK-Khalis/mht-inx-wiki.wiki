@@ -7,6 +7,9 @@ AIDA integrates with WTEC to manage zones, devices, and scenes efficiently. A **
 ## How to Create a Zone in AIDA
 
 1. Navigate to **Zone Setup** in the WTEC sidebar.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/001.png)
+
 2. The zone list page will be displayed.
 3. Click **Add New Zone**.
 4. A modal window will appear with zone details.
