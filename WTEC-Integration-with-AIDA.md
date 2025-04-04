@@ -180,6 +180,10 @@ AIDA integrates with WTEC to manage zones, devices, and scenes efficiently. A **
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/061.png)
 
+6. Scenes commands also send from zone listing pages.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/061.png)
+
 
 
 ---
