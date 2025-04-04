@@ -22,15 +22,19 @@ AIDA integrates with WTEC to manage zones, devices, and scenes efficiently. A **
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/004.png)
 
-5. Enter the zone name.
+5. Enter the zone name and zone UUID.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/005.png)
 
-6. Click the **Save** button.
+6. Add scenes with add scene button.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/006.png)
 
-7. The new zone will appear in the listing area.
+7. Click the **Save** button.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/006.png)
+
+8. The new zone will appear in the listing area.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/007.png)
 
@@ -51,7 +55,7 @@ AIDA integrates with WTEC to manage zones, devices, and scenes efficiently. A **
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/011.png)
 
 4. A modal window will appear with the zone details.
-5. Modify the zone details as needed.
+5. Modify the zone details and scenes as needed.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/012.png)
 
@@ -102,11 +106,14 @@ AIDA integrates with WTEC to manage zones, devices, and scenes efficiently. A **
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/025.png)
 
 6. Select the zone to which the device is connected.
-7. Click the **Save** button.
+
+7. Select Add zone option and eneter zone details, if zone not available.
+
+8. Click the **Save** button.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/026.png)
 
-8. The new device will appear in the listing area.
+9. The new device will appear in the listing area.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/027.png)
 
@@ -151,80 +158,7 @@ AIDA integrates with WTEC to manage zones, devices, and scenes efficiently. A **
 
 ---
 
-# WTEC Scene Management
-## How to Create a Scene in AIDA
-
-1. Navigate to **Control** in the WTEC sidebar.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/040.png)
-
-2. The scene list page will be displayed.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/041.png)
-
-3. Click **Add New Scene**.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/042.png)
-
-4. A modal window will appear with scene details.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/043.png)
-
-5. Enter the scene name.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/044.png)
-
-6. Select the zone.
-7. Select the dim level and color.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/045.png)
-
-8. Click the **Save** button.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/046.png)
-
-9. The new scene will appear in the listing area.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/047.png)
-
-
-
-## How to Edit a Scene
-
-1. Navigate to **Control** in the WTEC sidebar.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/040.png)
-
-2. The scene list page will be displayed.
-3. Click the **Edit (pencil) icon** for the desired scene.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/050.png)
-
-4. A modal window will appear with scene details.
-5. Modify the necessary details.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/051.png)
-
-6. Click the **Save** button.
-
-
-## How to Delete a Scene
-
-1. Navigate to **Control** in the WTEC sidebar.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/040.png)
-
-2. The scene list page will be displayed.
-3. Click the **Delete (trash) icon** for the desired scene.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/053.png)
-
-4. A confirmation modal window will appear.
-
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/054.png)
-
-5. Click **OK** to delete the scene.
-
+# Send Command to device
 
 ## How to Send Scene Commands to Devices
 
@@ -232,15 +166,17 @@ AIDA integrates with WTEC to manage zones, devices, and scenes efficiently. A **
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/040.png)
 
-2. The scene list page will be displayed.
+2. The control page will be displayed.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/041.png)
 
-3. Click the **Run (play) icon** for the desired scene.
+3. Select target zone.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/060.png)
 
-4. The scene command will be executed on the connected devices in the zone.
+4. User can control (Light On, Light Off, Dim Level and Defined Scenes) device zone based.
+
+5. Scenes available in the zonewill be list, when change zone.
 
 ![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/061.png)
 
