@@ -28,7 +28,7 @@ AIDA integrates with WTEC to manage zones, devices, and scenes efficiently. A **
 
 6. Add scenes with add scene button.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/006.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/0051.png)
 
 7. Click the **Save** button.
 
@@ -107,7 +107,11 @@ AIDA integrates with WTEC to manage zones, devices, and scenes efficiently. A **
 
 6. Select the zone to which the device is connected.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/0255.png)
+
 7. Select Add zone option and eneter zone details, if zone not available.
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/0256.png)
 
 8. Click the **Save** button.
 
@@ -176,9 +180,11 @@ AIDA integrates with WTEC to manage zones, devices, and scenes efficiently. A **
 
 4. User can control (Light On, Light Off, Dim Level and Defined Scenes) device zone based.
 
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/0601.png)
+
 5. Scenes available in the zonewill be list, when change zone.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/061.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/060.png)
 
 6. Scenes commands also send from zone listing pages.
 
