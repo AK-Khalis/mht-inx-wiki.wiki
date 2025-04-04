@@ -12,15 +12,15 @@ AIDA integrates with WTEC to manage zones, devices, and scenes efficiently. A **
 
 2. The zone list page will be displayed.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/main/wtec/002.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/002.png)
 
 3. Click **Add New Zone**.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/main/wtec/003.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/003.png)
 
 4. A modal window will appear with zone details.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/main/wtec/004.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/wtec/004.png)
 
 5. Enter the zone name and zone UUID.
 
