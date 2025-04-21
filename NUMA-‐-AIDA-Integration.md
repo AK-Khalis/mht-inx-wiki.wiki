@@ -93,19 +93,19 @@ NUMA is an air conditioning system where dissatisfaction is the norm due to non-
 
 4. A modal window will appear with device details and latest readings.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/19.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/19v1.png)
 
 5. Use the **arrow buttons** to control the NUMA air vent direction.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/20.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/20v1.png)
 
 6. Use the **slider** to adjust NUMA air speed.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/21.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/21v1.png)
 
 7. Click the **Reset** button to reset the device.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/22.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/22v1.png)
 
 
 
@@ -118,26 +118,39 @@ Yes, users can control NUMA devices at the cluster level.
 
 2. A page displaying controllers will appear.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/25.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/25v1.png)
 
 3. Select the desired cluster.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/26.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/26v1.png)
 
 Select NUMA device, if want particular NUMA
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/27.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/27v1.png)
 
 4. Use the **arrow buttons** to control NUMA air vent direction.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/28.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/28v1.png)
 
 5. Use the **slider** to adjust NUMA air speed.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/28.png)
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/28v1.png)
 
 6. Click the **Reset** button to reset the devices.
 
+# Identify NUMA condition with color
+
+1. Disabled or Off - Gray color
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/31.png)
+
+2. Good condition / Cool Air below 80&deg;F - Blue color
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/30.png)
+
+3. Bad conition / Hot air above 80&deg;F - Red color
+
+![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/numa/19v1.png)
 
 # Conclusion
 AIDA simplifies NUMA device management by providing an intuitive interface for adding, modifying, removing, and controlling air conditioning units. With the ability to control devices individually or at the cluster level, users can efficiently optimize air distribution and comfort. By following this guide, users can seamlessly integrate and manage NUMA devices within the AIDA ecosystem.
